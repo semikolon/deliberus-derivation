@@ -7,8 +7,8 @@ projects. The Derivation side is welcome to add its own section.*
 
 Deliberus keeps open questions in three registers, which hold different things:
 
-1. **[open-problems](https://deliberus.com/docs/open-problems): what is unsolved**, written for an outside reader who
-   wants to attack it. Start here. (Its plain-markdown copy joins `deliberus/` shortly.)
+1. **[deliberus/open-problems.md](deliberus/open-problems.md): what is unsolved**, written for an outside reader who
+   wants to attack it. Start here.
 2. **[deliberus/open-rulings.md](deliberus/open-rulings.md): 450 positions waiting for a ruling.** A working session
    asserted each of them; Fredrik has not yet said whether he holds it. One line each, grouped by topic; the full rows
    are in the ledger on the site.

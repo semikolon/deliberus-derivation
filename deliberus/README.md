@@ -11,8 +11,8 @@ Every file here is a copy of a page served publicly at `https://deliberus.com/do
 **Where to start**
 1. `vision.md`: what Deliberus is for and the wager behind it.
 2. `the-missing-layer.md`: what kind of thing it is, among the systems that came before.
-3. `open-problems.md`: what is unsolved (joins this folder shortly; until then https://deliberus.com/docs/open-problems).
-4. `depth.md` and `convergence.md` (the latter joins shortly; https://deliberus.com/docs/convergence): the two convictions most likely to interest a logician: nothing is permanently
+3. `open-problems.md`: what is unsolved.
+4. `depth.md` and `convergence.md`: the two convictions most likely to interest a logician: nothing is permanently
    atomic, and many disagreements dissolve when followed far enough down.
 5. `analysis-and-attunement.md`, `worldview-lenses.md`, `bridging.md`, `civilizational-vision.md`: the other core ideas.
 6. `extraction-pipeline.md`: how text becomes claims today.
