@@ -33,6 +33,10 @@ DOCS = [
     "open-problems.md",
     "extraction-pipeline.md",
     "academic-foundations.md",
+    # Why now, what it costs to understand another mind, and who could carry it.
+    "research/fractal-priors-for-success.md",
+    "research/carriers.md",
+    "research/lowering-the-cost.md",
     # Where Deliberus meets logic and checking: the closest ground to Derivation.
     "research/writing-out-the-unwritten.md",
     "research/the-chain-inside-a-link.md",

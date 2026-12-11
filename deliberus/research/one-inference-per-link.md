@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-11 from https://deliberus.com/docs/research/one-inference-per-link by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/one-inference-per-link by scripts/sync_deliberus.py. The site is the source. -->
 
 # One inference per link: how to make the keeper's chain provably small, without asking twice
 

@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-11 from https://deliberus.com/docs/vision by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-12 from https://deliberus.com/docs/vision by scripts/sync_deliberus.py. The site is the source. -->
 
 # Deliberus Vision
 
@@ -290,7 +290,7 @@ Full treatment: [research/complexity-transitions-and-why-now.md](https://deliber
 (the adjacent possible, the post-selection caution on *why me*) ·
 [research/the-scrutiny-gap.md](https://deliberus.com/docs/research/the-scrutiny-gap) (the persuasion measurements) ·
 [research/ai-slop-and-the-reasoning-layer.md](https://deliberus.com/docs/research/ai-slop-and-the-reasoning-layer) (the
-volume side) · [research/fractal-priors-for-success.md](https://deliberus.com/docs/research/fractal-priors-for-success) (the
+volume side) · [research/fractal-priors-for-success.md](research/fractal-priors-for-success.md) (the
 four conditions, summarised always-loaded in CLAUDE.md § The Success Prior in One Breath).
 
 **Founder, 2026-09-29, verbatim in Swedish:** *"jag känner att det är viktigt för mänskligheten eftersom vi är mitt inne i den teknologiska singulariteten just nu och AI-risker är på tapeten senaste månaden i global media och för att jag djupt tror att Deliberus kan hjälpa oss att synka om värderingar och alignment och gemensamt gynnsamma beslut och att inte gå under som art."* In English: we are in the middle of the technological singularity now, AI risk has dominated global media for the past month, and he deeply believes Deliberus can help humanity re-sync its values and alignment, reach mutually beneficial decisions, and not go under as a species. The same conviction is why the project pulls hardest on his time.

@@ -38,4 +38,31 @@ read what John shared and holds a reading of it, which moves in here when John s
 - **One text through both.** Proposed by Fredrik in April 2026 and still not done: take one outside text, analyse it
   with both, and compare what each finds and misses.
 
+## Why now, and who could carry projects like these
+
+Deliberus holds a reading of when tools that externalise reasoning get adopted, drawn from history: open science,
+statistics as public reason, double-entry bookkeeping with audit, and peer review won; Leibniz's *calculemus*,
+Esperanto and the Semantic Web did not. The winners had four conditions at once:
+
+1. a crisis of trust or verification raised the cost of reasoning nobody could see;
+2. writing reasoning down became about ten times cheaper;
+3. institutions existed whose own standing depended on adopting the tool;
+4. the tool mapped how people already reason, instead of asking them to reason in its terms.
+
+Read against today, Deliberus's own assessment: the first is arriving loudly (AI-written text and persuasion), the
+second holds (language models extract structure), the third is emerging, and the fourth is the one a project keeps
+true or loses. The fourth bears on both projects alike: every place a person must write in a system's own terms is
+a step toward the failures. Full reading: `deliberus/research/fractal-priors-for-success.md`.
+
+**The institutions that could carry such a tool** (`deliberus/research/carriers.md`): scientific publishing, now
+visibly overloaded by machine-written papers; fact-checking, which already works claim by claim (ClaimReview has
+over 130,000 structured fact-checks); the Swedish civic layer (Digidem, folkbildning, deliberation practitioners);
+and, further out, deliberative democracy (Polis, Decidim) and the AI-epistemics organisations. Derivation's own
+association belongs to that Swedish layer, which is a question for both sides: could the two projects reach those
+carriers together?
+
+**What it costs to understand another mind** (`deliberus/research/lowering-the-cost.md`): eight separate costs,
+from finding the reasoning at all to the social cost of being seen to understand the other side. Extraction is
+nearly solved; the social cost is probably the largest and no feature yet touches it.
+
 The Derivation side's view of this comparison goes below.

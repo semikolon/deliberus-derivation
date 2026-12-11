@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-11 from https://deliberus.com/docs/extraction-pipeline by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-12 from https://deliberus.com/docs/extraction-pipeline by scripts/sync_deliberus.py. The site is the source. -->
 
 # The Deliberus Extraction Pipeline
 

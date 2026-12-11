@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-11 from https://deliberus.com/docs/worldview-lenses by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-12 from https://deliberus.com/docs/worldview-lenses by scripts/sync_deliberus.py. The site is the source. -->
 
 # The Worldview Filter: Seeing Through Different Lenses
 

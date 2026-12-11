@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-11 from https://deliberus.com/docs/research/the-chain-inside-a-link by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/the-chain-inside-a-link by scripts/sync_deliberus.py. The site is the source. -->
 
 # The chain inside a link: how small a step must be, and when the machine writes, widens and narrows
 

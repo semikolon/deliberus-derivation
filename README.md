@@ -52,6 +52,10 @@ scripts/           sync_deliberus.py refreshes deliberus/ from the Deliberus rep
 
 Start with `QUESTIONS.md`. It only works if both sides answer.
 
+**For a first look at Deliberus**, read the illustrated overview at https://deliberus.com/in-pictures/ (plain HTML, so an AI
+can read it too): a worked example drawn as a map, who does what (narrow machine tasks, code, people), how a claim
+gets its strength, the eight costs of understanding another mind, why now, and what is still open.
+
 ## Ground rules
 
 1. Disagreement is the asset. Do not converge for the sake of tidiness.
