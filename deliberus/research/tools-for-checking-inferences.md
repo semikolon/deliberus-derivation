@@ -13,6 +13,8 @@ research helpers' reports, saved verbatim: `tools-for-checking-inferences/report
 
 ## 0. The answer
 
+*2026-12-11: the wider history (controlled languages from Montague and Attempto to Logical English), the hybrids since 2024 in which a model writes a controlled language and fixed code checks it, a measurement of a rule-based reader on our own claims (49% read, 6% finely enough to relate claims), and what would serve Deliberus: [controlled-english-and-logic-the-landscape.md](controlled-english-and-logic-the-landscape.md).*
+
 **Nothing off the shelf checks that one sentence is a rule's condition said of a term, the way spaCy tags
 parts of speech.** What exists falls into three parts, and they fit together:
 
