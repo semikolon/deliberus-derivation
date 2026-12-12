@@ -42,6 +42,7 @@ DOCS = [
     "research/the-chain-inside-a-link.md",
     "research/one-inference-per-link.md",
     "research/tools-for-checking-inferences.md",
+    "research/one-derivation-many-readings.md",
 ]
 LEDGER = "research/session26-open-rulings.md"
 SITE = "https://deliberus.com/docs/"

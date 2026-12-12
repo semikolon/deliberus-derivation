@@ -36,7 +36,7 @@ This phase splits into two lanes that run side by side.
 
 Deliberus maps how the claims relate: one claim supports another, attacks it, or is a part of it. Until 24 October 2026 it could also say that one claim *qualifies* or *reframes* another; that answer was where a link went when nothing else fitted, and it weighed nothing, so it was taken off the list ([the-yellow-link.md](https://deliberus.com/docs/research/the-yellow-link)).
 
-It also classifies the argument pattern when possible, using Walton-style schemes.
+For now it also names what kind of argument a link is, from a list of argument types, or says that none of them fits. That list is on its way out (step 4).
 
 #### 3b. Contested Words
 
@@ -46,15 +46,17 @@ This is where it notices that two people may both say "freedom" or "safety" whil
 
 ### 4. Critical Questions
 
-Once Deliberus has a candidate argument pattern, it generates the specific critical questions that pattern must survive.
+Every link from a reason to its claim is asked the same few questions. Is the premise acceptable? Does it bear on this conclusion here? What could defeat it? A more specific question is added only where it brings out an objection of its own.
 
-Those questions are not decorative. They are part of the reasoning structure and often become new claims that need answers.
+The questions are invitations. An answer becomes a claim, filed where its content belongs: on the reason it doubts, or on the claim that says how that reason bears on its conclusion. Only there can it move anything.
+
+Until November 2026 each argument type brought its own list of questions. Two such lists could ask for the same objection in two places, and one objection should have one home ([one challenge, one home](https://deliberus.com/docs/research/one-challenge-one-home)).
 
 ### 5. Self-Check
 
 Before saving anything, Deliberus audits its own work.
 
-It asks whether claims were missed, relations look wrong, or classifications feel too loose.
+It goes back over what it wrote, claim by claim and link by link, and asks whether each one holds up against the text. What it cannot catch is what was left out. On one real text, two premises that the whole second half rested on were dropped, and nothing noticed.
 
 ### 6. Store
 
@@ -74,11 +76,13 @@ That makes it possible to find nearby claims, build local neighborhoods, and pre
 
 Finally, Deliberus looks for claims from different sources that appear to support, attack, or meaningfully overlap with each other.
 
-This is how the graph stops being a pile of separate extractions and starts becoming one shared deliberation space.
+This is how the graph is meant to stop being a pile of separate extractions and become one shared deliberation space. It works best when a text's opponent is already on the map. A text that arrives alone in its debate gets almost no connections.
 
-Before any relation is named, the sameness keeper reads each candidate pair: since 2026-10-18 it first asks whether the two claims have any evidential bearing on each other at all, writes the shortest chain of claims that would connect them and counts how many of those steps the claims themselves assert, and only then names a key; a claimed overlap that rests on a long chain, or on steps neither claim asserts, is refused, since sharing a subject is not sharing evidence ([research/three-minds-and-the-leap.md](https://deliberus.com/docs/research/three-minds-and-the-leap) § 4a).
+**Cut, then compare, then link.** Every claim that comes in is first cut until nothing separable is still bundled, and a pair is compared only when both claims have been cut that far, since sameness can only be judged between sentences that each say one thing. A sentence that gives its own reason (*because*, *since*) is cut into its conclusion and its reasons, and the rule that ties them is kept under the link.
 
-A floor step stands in front of this, always: every entering claim is read by the splitter and cut to its separable parts first, and linking reads a pair only when both its claims stand at the floor, holding the rest. A sentence that gives its own reason inline (*because*, *since*) is cut first into its conclusion and reasons, the reasons linked as support for the conclusion and a rule kept under the link rather than linked on its own (T9, built the same day). On the production site every microtask is switched off, so nothing is cut or linked there. Why the order matters, and his ruling: [one challenge, one home](https://deliberus.com/docs/research/one-challenge-one-home) § 2d.
+Before any relation is named, each pair is asked whether the two claims bear on each other at all. The machine writes the shortest chain of claims that would connect them, and counts how many of those steps the claims themselves assert. An overlap that rests on a long chain, or on steps neither claim asserts, is refused, since sharing a subject is not sharing evidence ([three minds and the leap](https://deliberus.com/docs/research/three-minds-and-the-leap) § 4a, [one challenge, one home](https://deliberus.com/docs/research/one-challenge-one-home) § 2d).
+
+On the public site these small machine tasks are paused until each is reliable enough to trust, so nothing is cut or linked there today.
 
 ## What Comes Out
 
@@ -97,9 +101,11 @@ The pipeline is not the whole product.
 Short authored questions can now take a lighter "Think with Deliberus" path before full extraction. And the graph can later be queried as a read layer without re-running the full pipeline. This document is only about the extraction path itself.
 
 
-## When no scheme fits (added 2026-08-19)
+## When no argument type fits
 
-The relationship pass classifies inferences against a curated set of argument schemes — and that set is open by construction (Walton's own field test found 37% of real arguments initially fit none; see [scheme-set-exhaustiveness](https://deliberus.com/docs/research/scheme-set-exhaustiveness)). So the classifier carries an honest escape value, `does_not_fit`, rather than forcing the nearest label. Since 2026-10-10 the code asks for it first, as its own question (*does a listed scheme fit?*), before any scheme is named; that change is not on the live site yet. An unclassified inference still opens a descent: it receives four generic critical questions that apply to any inference at all — is the premise acceptable, does the conclusion actually follow from it, is there an exception, is there a stronger case for the opposite (the meta-level set from Yu & Zenker 2020). The rate of `does_not_fit` firings is itself a signal: rising means the taxonomy has met a kind of text it was not built from. It stayed at zero for three weeks, because a second catch-all label (`default_inference`, "plain step, nothing special") sat beside it and absorbed the confessions; it first fired on 2026-09-12 once the two were told apart in the prompt, and retiring the second label is proposed (`research/scheme-set-exhaustiveness.md` § The three runs that made it fire).
+The list of argument types was open by construction: in one field test 37% of real arguments at first fit none of them ([scheme-set exhaustiveness](https://deliberus.com/docs/research/scheme-set-exhaustiveness)). So the model may answer *none of these fits* rather than force the nearest label, and it is asked that first, as its own question. That order was learned the hard way. For three weeks the answer was never given, because a second catch-all (*a plain step, nothing special*) stood beside it and took every doubtful case.
+
+A link without a type loses nothing: it is asked the same general questions as every other link (the meta-level set from Yu & Zenker 2020). That is part of why the list itself is being retired.
 
 ---
 

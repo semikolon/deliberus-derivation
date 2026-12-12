@@ -18,6 +18,15 @@ Legitimacy-dependence: **maximal and acute** — the slop flood threatens the th
 
 The discovery of this sweep: this world is **already building shared claim infrastructure**, at production scale, right now. **Full Fact AI** (London): claim-type classifiers, claim matching, ~a third of a million sentences daily across 40+ organizations and 30 countries, expanding to US newsrooms before the 2026 midterms, and building an **AI Trust Benchmark**. **EFCSN's Integrity Base**: a shared European database of fact-checks, claims and appearances — auto-ingested, AI-annotated, human-reviewed — expected live autumn 2026. **IFCN/Poynter** as the network hub. And critically, the existing standard: **ClaimReview (schema.org)** — 130,000+ fact-checks already published as structured claim markup consumed by search engines. These organizations hold claims WITHOUT the reasoning layer: verdicts and matches, no argument structure, no strength semantics, no decomposition. **The interop move is obvious and cheap**: the graph can read and emit ClaimReview, making Deliberus the reasoning layer on top of infrastructure fact-checkers already trust. Their legitimacy-dependence is high (drowning in volume, funding pressure, needing differentiation from raw AI), their claim-native culture removes the biggest translation barrier, and their networks are the distribution.
 
+⚠ **Two things in this tier do not hold (checked 12 December 2026).** *Consumed by search engines* was already out of
+date: Google retired ClaimReview in its search results in the summer of 2025, without telling the fact-checkers
+([Poynter, 21 July 2025](https://www.poynter.org/ifcn/2025/google-claimreview-fact-checks-snippets-removed/)). The markup
+remains an open standard, with over 250,000 tagged fact-checks, and some use it to inform chatbots. And *emit
+ClaimReview* collides with what Deliberus is: a ClaimReview publishes a **verdict** by a reviewing organisation, and
+Deliberus maps reasoning and endorses no conclusion. Reading ClaimReview in stands. What goes out is § 9's first
+measure. The shared European database (Integrity Base) was still described as *expected this autumn* in the recap of
+GlobalFact 2026; no source found says it is live.
+
 ## Tier 3 — Deliberative democracy and the plurality movement
 
 Legitimacy-dependence: high — these practitioners sell deliberation *quality* and need instruments that certify it. Platform-carriers: **Polis / the Computational Democracy Project** (the bridging lineage the corpus already builds on), **Decidim** (Barcelona; participatory-democracy infrastructure across hundreds of municipalities), **vTaiwan / g0v and the Plurality orbit** (Audrey Tang, Glen Weyl / RadicalxChange — the community most explicitly seeking tools of this class), **Community Notes** (the production proof of the cross-tribal incentive), **Deliberati** (Jonathan Warden's argument-based ranking work — a close neighbor). Practitioner-carriers: the **OECD deliberative-wave** network, **newDemocracy**, **Involve**, **MASS LBP**, **Missions Publiques**, the **Danish Board of Technology** lineage — citizens'-assembly organizers whose facilitation work is exactly the co-present modality the workshop layer targets. Sweden-specific and workshop-native: **Digidem Lab** (Gothenburg, runs Decidim in Sweden) and the **folkbildning tradition** (studieförbunden — a century-old Swedish institution whose entire premise is structured collective learning circles; "discuss through Deliberus" is a studiecirkel with a map).
@@ -43,6 +52,27 @@ The infrastructure-studies lens says the win condition is becoming a *layer othe
 ## §8 Ranking, and the three doors to knock first
 
 Scoring the tiers on legitimacy-dependence × embedding capacity × reachability-from-here: **(1) the fact-checking claim infrastructure** — claim-native culture, live shared-database projects with 2026 timelines, a cheap concrete interop offer (ClaimReview in/out), and acute need; **(2) scientific publishing/preprint integrity** — maximal need, an entry point requiring nobody's permission, and the strongest why-now story; **(3) the Swedish civic layer** (Digidem, folkbildning, the deliberative practitioners) — smallest, but workshop-native, local, and the only tier where the co-present modality the corpus just ratified can be exercised this season. The plurality/AI-epistemics orbit (Tiers 3–4) is where the *idea* travels fastest and funding lives; the standards commons (Tier 7) is where the endgame (layer-not-destination) is decided; education (Tier 5) is the decade bet. A carrier plan is not an outreach plan — per the dogfooding-phase rule, nothing here licenses "come try it" promotion; it maps who to *watch, interoperate with, and be findable by* while the platform is not ready. **Gate corrected by the founder on 2026-10-22:** invitations to try wait for readiness in his eight parts, rather than a count of friends’ reports; talking about the project and conceptual collaboration continue ([signposts-for-the-whole-project.md](https://deliberus.com/docs/research/signposts-for-the-whole-project) § 4).
+
+## §9 Measures that need nobody's invitation
+
+**His words, 12 December 2026**: *"We should also take measures to see to it that institutions do take root for this!
+Which ones have we found emerging thus far?"* A session's proposals, unruled, none of them an invitation to try the
+platform. Each makes Deliberus something an institution can pick up where it already works.
+
+1. **Publish each claim page as a schema.org `Claim`.** That type exists, carries no verdict, and has room for who said
+   it and where it first appeared. Any crawler, assistant or fact-checker's tool can then read a claim of ours as a
+   claim. Our pages carry no such markup today. Small, and undone by deleting a tag.
+2. **Propose how claims bear on each other, where the web's vocabulary is kept.** The schema.org page for `Claim` says:
+   *"At this time, Schema.org does not define any types of relationship between claims. This is a natural area for future
+   exploration."* Those relations (a reason for, a reason against, a part of what it says, takes for granted) are what
+   Deliberus has spent its rulings on. A short proposal, with our own pages as the working example, is a public act that
+   asks nobody to join, and it is tier 7's endgame, the layer and not the destination. The wording is his, and it waits
+   for the link types to settle.
+3. **Read fact-checks in.** A fact-check names a claim, who said it and where. It could enter as a reason from a named
+   source, never as a verdict on the claim. First step: ten published ones read in by hand, to see what is lost.
+
+Order: the first whenever the claim pages are next worked on; the third as a trial of ten; the second on his word.
+Not re-checked since August: tiers 1 and 3 to 7.
 
 ## Cross-references
 

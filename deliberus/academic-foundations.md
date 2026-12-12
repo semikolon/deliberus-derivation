@@ -12,7 +12,7 @@ A synthesis of research papers informing the design of a collaborative deliberat
 
 ### 1. Scheuer et al. -- "Computer-Supported Argumentation" (Springer, ~2010)
 
-**Source:** FERMI drive, `Argument mapping/Computer-supported argumentation.pdf`
+**Source:** the project's own library, `Computer-supported argumentation.pdf`
 
 A comprehensive survey of computer-supported argumentation systems across educational and collaborative contexts.
 
@@ -29,7 +29,7 @@ A comprehensive survey of computer-supported argumentation systems across educat
 
 ### 2. Monk & van Gelder -- "Enhancing Our Grasp of Complex Arguments" (Austhink, 2009)
 
-**Source:** FERMI drive, `Argument mapping/enhancing-our-grasp-of-complex-arguments.pdf`
+**Source:** the project's own library, `enhancing-our-grasp-of-complex-arguments.pdf`
 
 A keynote address making the case that argument mapping is a cognitive necessity, not a luxury.
 
@@ -46,7 +46,7 @@ A keynote address making the case that argument mapping is a cognitive necessity
 
 ### 3. van Gelder -- "What Is Decision Mapping?" (Austhink, 2010)
 
-**Source:** FERMI drive, `Argument mapping/What is DecisionMapping.pdf`
+**Source:** the project's own library, `What is DecisionMapping.pdf`
 
 A practitioner-oriented brief explaining decision mapping as an extension of argument mapping for deliberative choices.
 
@@ -63,7 +63,7 @@ A practitioner-oriented brief explaining decision mapping as an extension of arg
 
 ### 4. Interview with Tim van Gelder (The Reasoner, Vol. 4 No. 2, February 2010)
 
-**Source:** FERMI drive, `Argument mapping/Interview with Tim van Gelder - TheReasoner-4(2).pdf`
+**Source:** the project's own library, `Interview with Tim van Gelder - TheReasoner-4(2).pdf`
 
 An interview covering van Gelder's intellectual journey from AI to intelligence augmentation (IA), and the practical state of argument mapping.
 
@@ -80,7 +80,7 @@ An interview covering van Gelder's intellectual journey from AI to intelligence 
 
 ### 5. Yang -- "Visualizing Argumentation: Software Tools for Collaborative and Educational Sense-Making" (Book Review, 2003)
 
-**Source:** FERMI drive, `Health Psychology/Social & Collective/tools for collaborative sense-making, argument visualization.pdf`
+**Source:** the project's own library, `tools for collaborative sense-making, argument visualization.pdf`
 
 A review of the edited volume by Kirschner, Buckingham-Shum, and Carr (Springer, 2003).
 
@@ -98,7 +98,7 @@ A review of the edited volume by Kirschner, Buckingham-Shum, and Carr (Springer,
 
 ### 6. Chesnevar et al. -- "Towards an Argument Interchange Format" (Knowledge Engineering Review, 2007)
 
-**Source:** FERMI drive, `Health Psychology/Social & Collective/towards argument interchange format.pdf`
+**Source:** the project's own library, `towards argument interchange format.pdf`
 
 A consensus specification for an Argument Interchange Format (AIF) enabling interoperability between argumentation tools and multi-agent systems.
 
@@ -110,13 +110,13 @@ A consensus specification for an Argument Interchange Format (AIF) enabling inte
 - The AIF supports Toulmin's scheme as a special case: data, warrant, backing, qualifier, rebuttal, and claim all map to I-nodes and S-nodes.
 - Three concrete reifications demonstrated: ASPIC inference engine (XML), Araucaria (AML, supporting Toulmin and Wigmore styles), and RDF/RDFS (Semantic Web).
 
-**Relevance to Deliberus:** The AIF is the most important technical reference for Deliberus's data model. The I-node/S-node distinction -- where every connection between claims must be mediated by an explicit reasoning scheme -- enforces argument quality at the structural level. Deliberus should adopt or extend AIF as its internal representation. The RDF reification is directly relevant if Deliberus uses a knowledge graph backend.
+**Relevance to Deliberus:** The AIF is the most important technical reference for Deliberus's data model. The I-node/S-node distinction -- where every connection between claims must be mediated by an explicit reasoning scheme -- enforces argument quality at the structural level. When this was written, in March 2026, the advice was to adopt AIF as the internal representation. The project decided against it: Deliberus has one kind of node for what people assert, the claim, and where the inference between two claims is written out, it is written as claims too. An export to AIF stays possible.
 
 ---
 
 ### 7. Mercier & Sperber -- "Why Do Humans Reason? Arguments for an Argumentative Theory" (~2011)
 
-**Source:** FERMI drive, `MercierSperberWhydohumansreason.pdf`
+**Source:** the project's own library, `MercierSperberWhydohumansreason.pdf`
 
 A landmark paper in evolutionary cognitive science proposing that the primary function of human reasoning is argumentative -- to produce and evaluate arguments in social communication.
 
@@ -134,7 +134,7 @@ A landmark paper in evolutionary cognitive science proposing that the primary fu
 
 ### 8. Shneiderman -- "Managing the Social Dynamics of Collective Intelligence" (Slide Deck, 2012)
 
-**Source:** FERMI drive, `collectiveintelligence-2012-shneiderman-v2.pdf`
+**Source:** the project's own library, `collectiveintelligence-2012-shneiderman-v2.pdf`
 
 A presentation on technology-mediated social participation for national priorities (health, education, government, environment).
 
@@ -151,9 +151,9 @@ A presentation on technology-mediated social participation for national prioriti
 
 ### 9. Predictive Liquid Democracy
 
-**Source:** File not found on FERMI volume.
+**Source:** in the project's old library, `PredictiveLiquidDemocracy.pdf`, and not yet read for this page.
 
-This paper was not located in the archive. It likely covers mechanisms for delegating voting power transitively in democratic systems, with predictive elements.
+From its title it covers mechanisms for delegating voting power transitively in democratic systems, with predictive elements. Nothing in Deliberus rests on it.
 
 ---
 
@@ -207,9 +207,11 @@ This paper was not located in the archive. It likely covers mechanisms for deleg
 
 ## Most Actionable Ideas for Deliberus
 
+*Written in March 2026, from the nine papers above and before anything was built. Where the project later went another way, the item says so.*
+
 ### Tier 1: Core Architecture Decisions
 
-1. **Adopt AIF as the data model** (Paper 6). The I-node/S-node distinction with explicit reasoning schemes is the right abstraction. It enforces argument quality structurally and enables interoperability with future tools.
+1. **Adopt AIF as the data model** (Paper 6). The I-node/S-node distinction with explicit reasoning schemes enforces argument quality structurally and enables interoperability with future tools. *Not adopted: see paper 6 above.*
 
 2. **Dual-layer representation** (Papers 4, 6). Human-readable argument maps on top of machine-processable AIF structures underneath. This resolves van Gelder's observation that maps resist computation -- the visualization is for humans, the graph is for AI.
 
@@ -221,9 +223,9 @@ This paper was not located in the archive. It likely covers mechanisms for deleg
 
 5. **Reader-to-Leader participation tiers** (Paper 8). Design for passive reading, active contributing (adding claims/evidence), collaborative structuring (organizing argument maps), and leadership (moderating, synthesizing).
 
-6. **Moderate ontology granularity** (Papers 1, 6). Start with ~8-10 extensible types. Use AIF's core+extension model: claims, evidence, inference, conflict, preference as core; domain-specific types as extensions.
+6. **Moderate ontology granularity** (Papers 1, 6). Start with ~8-10 extensible types. Use AIF's core+extension model: claims, evidence, inference, conflict, preference as core; domain-specific types as extensions. *What was built: claims of a few kinds, questions, and nine kinds of link between claims.*
 
-7. **Design for genuine disagreement** (Paper 7). The platform must actively surface opposing viewpoints and counterarguments. If all participants agree, reasoning degrades (group polarization). Consider adversarial pairing, mandatory counterargument prompts, or devil's advocate features.
+7. **Design for genuine disagreement** (Paper 7). The platform must surface opposing viewpoints and counterarguments. If all participants agree, reasoning degrades (group polarization). Consider adversarial pairing, mandatory counterargument prompts, or devil's advocate features. *Later evidence narrows this: a month of following the other side's opinions made people more polarized, and what helped was meeting the other side's reasons from a person. So: their reasons, never their flags.*
 
 ### Tier 3: AI-Assisted Features
 
@@ -259,11 +261,12 @@ Shneiderman (Paper 8) identifies the participation challenge but the CSAV case s
 ### Procaccia, Konya, et al. -- "Using Collective Dialogues and AI to Find Common Ground Between Israeli and Palestinian Peacebuilders" (FAccT '25 / arXiv:2503.01769, 2025)
 
 **Key findings:**
-- Reports collective statements, including demands to world leaders, with **at least 84% agreement from participants on each side** in an AI-assisted dialogue with Israeli and Palestinian peacebuilders.
+- Reports collective statements from an AI-assisted dialogue with Israeli and Palestinian peacebuilders: five demands to world leaders with **at least 90% agreement on every side**, and five messages to residents with at least 84%.
 - Utilizes **bridging-based ranking** (Diverse Approval / group-aware scoring) to surface statements that resonate across deep divide lines.
-- Proves that "bridging" is a computable signal that can identify areas of consensus previously invisible to participants.
+- Shows that bridging between *statements* can be computed, and that it can find common ground the participants had not seen.
+- The peacebuilders chose to take part, and there was no comparison group.
 
-**Relevance to Deliberus:** Direct empirical validation of the bridging and convergence thesis. This paper provides a methodological template for Deliberus's ranking mechanisms and cooperation-discovery experiments.
+**Relevance to Deliberus:** Evidence that bridging works under the hardest conditions, at the level of statements. Bridging between *reasons* is the step Deliberus adds, and nothing here tests it. The paper is a template for ranking and for experiments in finding cooperation.
 
 ---
 
@@ -277,7 +280,7 @@ Shneiderman (Paper 8) identifies the participation challenge but the CSAV case s
 
 ---
 
-### Twelve books from one video, read against the corpus (October 2026)
+### Twelve books from one video, read against the corpus
 
 Read from reviews and critics, none from the books themselves; Claude's reading, nothing ruled. The
 argument for each line is in [research/twelve-books-read-against-deliberus.md](https://deliberus.com/docs/research/twelve-books-read-against-deliberus); the first four were read first in
@@ -296,13 +299,13 @@ The same in plain words, with everyday cases and the minute in the video:
 | Ashby, *An Introduction to Cybernetics* | the law under the answer *does not fit*, under variety among contributors, and under reuse as the way checking keeps pace |
 | Paul, *Transformative Experience* | an argument for mapping what surrounds an experience and not the experience; a report of a hard choice should say whether its author made it |
 | Scott, *Seeing Like a State* | his remedy is largely how the graph is written; his four conditions are the clauses of the constitution nobody has written |
-| Gigerenzer and Selten (eds.), *Bounded Rationality* | outside support for the weakest-part rule; every stop rule should say where it was measured |
+| Gigerenzer and Selten (eds.), *Bounded Rationality* | outside support for letting one argument stand as its weakest premise; every stop rule should say where it was measured |
 | Jullien, *A Treatise on Efficacy* | how the project acts in the world, and, in his last chapters, the manipulation the product is built against |
 | Mercier and Sperber, *The Enigma of Reason* (see also paper 7 above) | separate the one who builds a case from the one who judges it; the strong results are for problems with a showable answer |
 
 ---
 
-### Analogy in working science, and tools as the engine of discovery (added 2026-11-05)
+### Analogy in working science, and tools as the engine of discovery
 
 - **Dunbar, "How scientists think" (1997)** — four molecular biology labs coded for a year: 99 analogies in 16 meetings, 2 outside biology, both used to explain. Far kinship is rare and explanatory; the analogy daemon should expect that proportion.
 - **Mitchell, Night Science 83 (2026) and "Abstraction and Analogy-Making in AI" (2021)** — analogy as the constant, mostly unconscious mapping of the new onto the known; the skill is judging a connection, not making one; models are not yet good judges. The daemon's two-pass reason, from Copycat's co-author.
@@ -322,18 +325,19 @@ would otherwise get wrong. The papers analysed at length are the summaries above
   set** (his own field test: 37% initial no-fit), with a `does_not_fit` confession value, Aug 2026.
 - **Dung, abstract argumentation frameworks / ASPIC+** — the ancestry of the strength layer. We do
   **not** use Dung's in/out extensions; we use gradual semantics on a bipolar framework.
-- **Potyka, QEM (KR 2018)** — the live strength computation on the question and parts channels; since 2026-10-23 (ledger Q46) the reasons channel adds in log-odds instead, Potyka's logistic semantics in offset form, over the reasons read as independent (`deliberus/graph/accrual.py`, `docs/research/how-independent-reasons-add.md` § 10). Since 2026-09-28 (ledger Q33; live since 2026-09-30) each link feeds its supporter's own computed strength times the link's relevance, recursively, closing the
+- **Potyka, QEM (KR 2018)** — the live strength computation for the general questions asked of a link. Reasons add in log-odds instead, Potyka's logistic semantics in offset form, over the reasons read as independent (`deliberus/graph/accrual.py`, `docs/research/how-independent-reasons-add.md` § 10). Each link feeds its supporter's own computed strength times the link's relevance, recursively, closing the
   old divergence of feeding one counted number per link. QEM itself has no link weights; the product
   with a link weight comes from later edge-weighted variants, closest to ours Yin, Potyka et al. 2025,
   who read the weight as relevance (`docs/research/strength-calculus-literature/`). Still ours: offsets rather than
   raw degrees (an unexamined claim adds nothing), and one iteration where his is a fixed point (the live
   argument links hold no two-cycles, measured 2026-09-28). ⚠ 2026-10-25 (ledger BD16): a part link carries no strength
   to its whole, so QEM's parts channel is switched off (`PARTS_CARRY_STRENGTH` in `deliberus/graph/badge_inputs.py`).
-- **Nouioua & Risch, necessary support** — shipped as `support_semantics`: an attack on a required
-  part induces an attack on the whole, and the correct behaviour is a **ceiling, not a sum**. It
-  removes the splitting incentive (3 parts and 12 parts both score 0.502). ⚠ 2026-10-25 (ledger BD16): a part link carries no
-  strength to its whole, so this ceiling no longer acts; the weakest-part rule lives on as the weakest premise
-  within one argument (ledger Q38).
+- **Nouioua & Risch, necessary support** — an attack on a required part induces an attack on the whole,
+  and the correct behaviour is a **ceiling, not a sum**. It shipped as `support_semantics` and removed the
+  reward for splitting a claim. A part passes no strength to its whole at all, so the
+  ceiling no longer acts there. The idea survives inside an argument, where the premises are needed
+  together: they combine as a conjunction, and where nobody has recorded how they depend on each other the
+  result is a range, with the weakest premise as the figure shown.
 - **arXiv:2603.06067 (2026)** — attackers and supporters aggregated in three independently
   constrainable stages; supplied a ready-made ontology constraint (no argument both supports and
   attacks one target — measured live at zero violations).
@@ -348,12 +352,11 @@ would otherwise get wrong. The papers analysed at length are the summaries above
   residue vs 3%), which is why we run a curated open set rather than a derived one.
 - **Scheuer et al., computer-supported argumentation review** — two findings we are inside: a
   **~30-type ontology confuses users while too coarse limits analysis, with the sweet spot around ten
-  extensible types** (we run 11 edge types), and **graphs are the most expressive representation but
+  extensible types** (we run nine kinds of link from claim to claim), and **graphs are the most expressive representation but
   hit the spaghetti problem at scale** — the hairball, named by this field before we met it.
 - **Yu (Informal Logic 2025)** — linked vs convergent support may be readable off scheme structure
   rather than hand-tagged; our usable proxy is same-target-same-scheme.
-- **The words for a step, as used here** (added 2026-10-14 on the founder's word: *"These should
-  probably be cited in our claude.md somewhere"*). **Inference**: any step from premises to a
+- **The words for a step, as used here**. **Inference**: any step from premises to a
   conclusion; the rule that licenses it is a *rule of inference* (modus ponens is one), Toulmin's
   *warrant*. A step at its floor is one inference, one stated rule applied once (AG14's third clause,
   ruled the same day). **Deduction**: an inference whose conclusion cannot be false if its premises
@@ -363,11 +366,12 @@ would otherwise get wrong. The papers analysed at length are the summaries above
   withdrawable when more arrives; Walton's schemes are patterns of these, and most steps in the graph
   are this kind, not deductions. Whether a step at the floor is a deduction depends on its rule.
 - **Pollock, "Defeasible Reasoning and Degrees of Justification" (2010) · Prakken, accrual (ICAIL
-  2005, 2019)** — read in full 2026-10-14: neither sums two reasons for one claim. Pollock gives a
+  2005, 2019)** — read in full: neither sums two reasons for one claim. Pollock gives a
   claim its best reason and writes any lift as a third reason about the pair, attackable; Prakken's
-  first principle is that an accrual's strength cannot be calculated from its elements. The sum on
-  the argument channel is the gradual-semantics tradition's, nobody's position on accrual
-  (`docs/research/pollock-against-accrual-and-the-overlap-check.md`; ledger Q37).
+  first principle is that an accrual's strength cannot be calculated from its elements. Deliberus now
+  starts where Pollock does, since the best argument stands alone until somebody has read the others as
+  independent of it. Only then do they add, and that sum is the gradual-semantics tradition's
+  (`docs/research/pollock-against-accrual-and-the-overlap-check.md`, `docs/research/how-independent-reasons-add.md`).
 
 - **List & Pettit, the discursive dilemma** — shipped as `GET /claims/{id}/discursive-dilemma`:
   premise-votes and conclusion-votes can diverge, so a majority on every premise need not be a
@@ -385,7 +389,7 @@ would otherwise get wrong. The papers analysed at length are the summaries above
 - **Wanner et al. (JHU, DnDScore line)** — decomposition quality comes from **theory in the prompt**
   (Russell's logical atomism + neo-Davidsonian event semantics); their pure-syntactic arm scored
   **worst**. Gave us coverage / coherence / atomicity as vocabulary. Built here as
-  `decompose_claim.py` (⚠ 2026-10-10: no longer propose-only or unwired; since 2026-09-21 it writes marked parts, see the topic row on how a claim should be cut).
+  `decompose_claim.py`, which writes the parts it finds into the graph, marked as a machine's.
 - **Bar-Haim et al., key point analysis (ACL 2020)** — the compression ceiling: seven key points
   written **blind** cover **72.5%** of 6,515 arguments (one covers 41.3%), saturating; **22.8%**
   human-ambiguous. So reuse is front-loaded and the residual quarter is where the crux lives.
@@ -423,12 +427,15 @@ would otherwise get wrong. The papers analysed at length are the summaries above
 **Reasoning psychology — what humans actually do**
 - **Mercier & Sperber** — the argumentative theory: reasoning is largely post-hoc, so auto-generated
   premise chains find the rider's story rather than the elephant's motivation. This is why Claude's
-  March 2026 research argued against full recursive auto-decomposition. The founder never ruled
-  that, and has asked since for every unstated premise to be written out; the proposal is one step
-  at a time, with the writing checked (`docs/research/writing-out-the-unwritten.md`).
-- **Kahan** — every reasoning-proficiency measure makes polarization on contested questions **worse**;
-  **curiosity alone reverses it** (20–44pp). Deliberus is comprehension capacity industrialised, so
-  curiosity is a precondition on the wager, not a growth topic.
+  March 2026 research argued against full recursive auto-decomposition. That was never the founder's
+  position, and the project went the other way: the machine may and should write out the deeper steps, as
+  the smallest inferences it can, each marked as the machine's and open to attack, with the writing
+  quality-controlled (`docs/research/the-chain-inside-a-link.md`).
+- **Kahan** — in his studies, people who scored higher on reasoning were **more** polarized on contested
+  questions. (Others found the same; one large replication, Persson et al. 2021, did not.) The exception was
+  **curiosity**: science-curious partisans chose to read the article that went against them, by 20 to 44
+  percentage points. That measures reading, not changed minds. Deliberus is comprehension capacity
+  industrialised, so curiosity is a precondition on the wager, not a growth topic.
 - **PACE (Gruber & Ranganath)** — a gap yields curiosity only when appraised **closable**, and
   anxiety-inhibition when not. The mechanism under *no gap displayed without a move offered*.
 - **Zurn & Bassett, *Curious Minds*** — curiosity as a practice of CONNECTION, not acquisition
@@ -501,8 +508,9 @@ would otherwise get wrong. The papers analysed at length are the summaries above
   be spread thin across many barely-checkable subclaims. Standing threat-model entry, mitigated by
   stability-under-redecomposition and explicit `undecided`, never closed.
 - **Tessler et al., the Habermas Machine** — the same lab's earlier work and the lineage of the
-  facilitation study above; it *produces* the group statement, which is the role Deliberus declines.
-  Whether declining synthesis actually avoids the steering effect is open and testable.
+  facilitation study above; it writes the *group's* statement, which Deliberus declines to do. What Deliberus
+  does write is an answer to one reader's question, with its sources attached and what it left out counted.
+  Whether that avoids the steering effect is open and testable.
 - **Correlated Errors (ICML 2025)** — models agree on wrong answers more than chance, and correlation
   **rises with accuracy**: cross-model consensus is weakest exactly where it matters.
 - **Cognitive commons (arXiv:2607.29380)** — the validation tether, and detect-but-defer (80.7%
@@ -590,21 +598,3 @@ would otherwise get wrong. The papers analysed at length are the summaries above
   contested — hold loosely).
 - **Porter, *Trust in Numbers*** — impersonal explicit rules substitute for trust between strangers
   (the *show the work* tile), **and** the rider: legibility technologies that win get captured.
-
----
-
-## Source File Locations
-
-All PDFs are located in the FERMI drive Dropbox PDF Archive:
-
-| # | Paper | Path (relative to PDF Archive) |
-|---|---|---|
-| 1 | Scheuer et al. | `Argument mapping/Computer-supported argumentation.pdf` |
-| 2 | Monk & van Gelder | `Argument mapping/enhancing-our-grasp-of-complex-arguments.pdf` |
-| 3 | van Gelder | `Argument mapping/What is DecisionMapping.pdf` |
-| 4 | van Gelder interview | `Argument mapping/Interview with Tim van Gelder - TheReasoner-4(2).pdf` |
-| 5 | Yang (book review) | `Health Psychology/Social & Collective/tools for collaborative sense-making, argument visualization.pdf` |
-| 6 | Chesnevar et al. | `Health Psychology/Social & Collective/towards argument interchange format.pdf` |
-| 7 | Mercier & Sperber | `MercierSperberWhydohumansreason.pdf` |
-| 8 | Shneiderman | `collectiveintelligence-2012-shneiderman-v2.pdf` |
-| 9 | Predictive Liquid Democracy | **Not found on FERMI volume** |

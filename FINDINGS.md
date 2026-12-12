@@ -44,3 +44,17 @@ from the different ways of knowing and then bridges between them, or from one sh
 **2026-12-12 · Deliberus side · third correction, [K] from both projects' own texts and from Fredrik.** Sorting by field
 is shared as well, and the two projects don't start from opposite ends. One shared map and many worldviews should keep
 shaping each other, in both. What is left is a difference in how we lean.
+
+**2026-12-12 · Deliberus side · [K] from the paper's first four sections and a model we ran; the bridge between the projects is [I].** There is a theorem
+from databases (Green, Karvounarakis and Tannen 2007, cs.ucdavis.edu/~green/papers/pods07.pdf) that fits what both projects want. Write down
+once, for each conclusion, every smallest set of premises it follows from. That list belongs to nobody. Then read it by whichever standard you
+like: strictly, for somebody who holds certain premises; by its weakest premise; or as a chance. So *one map or many systems* may be two
+questions: the derivation can be shared while each way of knowing keeps its own standard for reading it. Reasoning, sources and a small model
+that runs by itself: `deliberus/research/one-derivation-many-readings.md`.
+
+**2026-12-12 · Deliberus side · [K] from our own tests, with a question to Derivation.** The same model shows two faults in how Deliberus computes
+strengths today. If radio, television and a newspaper all repeat one interview, and the interview is 90 % likely to be right, our arithmetic can
+reach 99.9 % when it should stay at 90. And if an earthquake sets off the alarm, our arithmetic makes a burglary more likely, though an
+earthquake says nothing about burglars. Both come from passing one value per statement along the chain and forgetting what lies beneath it.
+**So, for Derivation:** your Core Theory page speaks of a margin of error. If each statement carries one, how does it travel to the conclusion, and
+what happens when two premises rest on the same source?

@@ -1,6 +1,6 @@
 # Deliberus: positions waiting for a ruling
 
-Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 450 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
+Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 449 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
 
 ## Arc A — Measurement: extraction speed and the live-session budget
 
@@ -503,19 +503,16 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 
 ## Arc AU — the what-if view: a reader's suppositions, two people's lenses and a policy's rules through one door (2026-10-22)
 
-- **AU1** One computation for a reader's suppositions, a holder's lens and a policy's rules: grant some claims and recompute.
 - **AU2** The first what-if view: one branch seen from the position that disagrees, in that holder's own words.
 - **AU3** That a person's worldview lens is built only from claims and marks they made themselves, never from guesses.
 - **AU4** Building the dial for supposing another weighting only after a link's relevance is a claim someone can hold.
-- **AU5** That no what-if shows a number until the arithmetic for combining reasons is built and ruled.
-- **AU6** Scoring which premises carry the difference between two lenses fairly, beside the smallest change that flips the conclusion.
-- **AU7** That every what-if result is labelled supposing, shows all consequences, and sets each granted premise beside its current reading.
 - **AU8** That the mind-meld succeeds when each holder accepts the rendering of their own position, not when anyone changes their mind.
 - **AU9** Computing the four places minds part that can be supposed, and showing standards and stakes only in the holders' words.
 - **AU10** That trying out a policy's consequences uses the same what-if machinery as a reader's suppositions.
 - **AU11** Showing several lenses side by side with a readout per claim, never merged into one position.
 - **AU12** Putting first the claims that the conclusion rests on most and that the lenses split over.
 - **AU13** That granting a premise may lead a holder to reject the link instead of the conclusion, recorded as their own act.
+- **AU16** That what somebody says of the conclusion itself is shown beside their reasons and never counted among them.
 
 ## Arc AV — signposts for the whole project (2026-10-22)
 
@@ -605,17 +602,22 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 
 ## Arc BN — conditional decisions and commitments: what *if P, I will do Q* is in the graph (2026-12-11)
 
-- **BN1** How the graph shows whether the act a conditional commitment names is the better act once its condition holds.
 - **BN2** Where in a commitment's condition a decision should switch, and whose number that is.
 - **BN3** What a decision claim's strength in Deliberus is, and where a choice between options with sizes is computed.
+- **BN7** What an assistant or a page that reads out a person's decision from the graph may say.
 
 ## Arc BO — where a count comes from: a standard for a reference class's sources, the seeded counts re-checked, and effect sizes as counts (2026-12-11)
 
-- **BO1** Which published sources a reference class's counted cases may come from, in what order, and how a count must be read before it is filed.
-- **BO2** That the outcome a count measured matches the outcome its reference class states, and what follows for three live reference classes whose counts do not.
 - **BO3** Whether counts from cases chosen by fame or interest are pooled with counts from cases sampled from a defined frame in one reference class.
 - **BO4** At which level a count is filed when its cases are nested in papers, or when its source already contains an earlier counted source.
 - **BO5** Which newer, larger or more complete sources found in the re-check are filed as further bundles under existing reference classes.
 - **BO6** How a study that reports an effect on a scale, rather than counts of cases, can give a reference class a number.
 - **BO7** How the counts filed under one reference class are combined into its rate, and what is shown beside the rate.
 - **BO8** Where a likelihood ratio from published evidence goes in the graph, as against a counted rate for a reference class.
+
+## Arc BP — one derivation, many readings: what strict logic, lenses and strengths share, and what a strength cannot carry upward (2026-12-12)
+
+- **BP1** What exactly every reader of the graph has in common when their worldviews and standards differ.
+- **BP2** What the strength calculus does when two reasons for or against one claim rest on a claim they have in common.
+- **BP3** Whether a claim made likelier by its cause should in turn make likelier what it is a sign of.
+- **BP4** What stands beside a claim's strength to say how much of the question has been shown at all.

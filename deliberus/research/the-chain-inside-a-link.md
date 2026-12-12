@@ -10,7 +10,7 @@ deeper steps, under the quality control of the other small tasks (ledger AG6). T
 opposite in § 4.3 and § 5.1, and both are corrected below. What that quality control is:
 [quality-control-for-deeper-steps.md](https://deliberus.com/docs/research/quality-control-for-deeper-steps). Nothing here is built.
 
-**Added 2026-10-13 (§ 10, § 11).** He asked whether *how strongly a reason counts if it is true* is
+**Added (§ 10, § 11).** He asked whether *how strongly a reason counts if it is true* is
 anything other than relevance, and said that every step the machine writes under a link should be
 the smallest inference possible, with the floor for a step the same kind of floor as the one ruled
 for splitting a claim. His words and Claude's reading of them are in § 10. Unruled. On his word the
@@ -66,12 +66,12 @@ read from their own texts as search extracts and are given in other words.
 9. **A rule is kept as every wording proposed for it.** Cases from texts and people push the
    narrowest standing wording wider. Counter-cases from texts and people push the widest standing
    wording narrower. The order they arrive in does not matter. § 5.3.
-10. **Added 2026-10-13: a step has a floor of the same kind as a claim has.** A step is at its
+10. **A step has a floor of the same kind as a claim has.** A step is at its
     floor when it applies one stated rule once, and every doubt a reader could still have is about
     a written sentence or is one of that kind of step's standing questions. A leap is a step with
     a doubt that has nowhere to go. And a machine should not be asked how strongly a link bears
     while nothing is written under it. § 10.
-11. **Added 2026-10-13: ten links were written that way, as a trial.** What comes out is the
+11. **Ten links were written that way, as a trial.** What comes out is the
     sentences a link silently needed, each a place to disagree. The floor needs two tests that
     pull against each other: no ordinary situation where the step's sentences hold and its end
     fails, and no sentence that could be taken away. A chain at its floor says what would have to
@@ -504,7 +504,7 @@ outward.**
 
 ---
 
-## 10. The floor of a step, and what is left on a link (2026-10-13)
+## 10. The floor of a step, and what is left on a link
 
 **His words**, 2026-10-13. A session had told him that four models agree on whether a reason bears
 on a claim and disagree on *how strongly*.
@@ -722,7 +722,9 @@ returned no note that states it. On 8 October his question had joined the two di
 arithmetic ([the-squirrel-and-the-strength-calculus.md](https://deliberus.com/docs/research/the-squirrel-and-the-strength-calculus)
 § 2). Today he joins them at the floor.
 
-## 11. Ten links written to the floor: a trial (2026-10-13)
+## 11. Ten links written to the floor: a trial
+
+Run on 2026-10-13.
 
 *His word, the same day, to the question whether ten of the test links should be written to the
 floor for him to read before he rules on it as the standard: **"Yes, write the ten links to the
@@ -928,9 +930,9 @@ the start nothing says its condition is met.
 - **A use that needs no ruling on weight.** The sentences a link also needs could be shown under
   the link as open places to answer, each with its move. Proposed, unbuilt.
 
-### 11.8 Ruled: the smallest step is the standard, by two tests (2026-10-13)
+### 11.8 Ruled: the smallest step is the standard, by two tests
 
-The page was sent to him with one question: *"is smallest-step the standard for what a machine
+Ruled on 2026-10-13. The page was sent to him with one question: *"is smallest-step the standard for what a machine
 writes under a link? My pick is yes, stated as two tests: no gap, and no sentence that could be
 removed."* His answer: ***"Excellent. Yes, agreed."*** It is ledger row AG14.
 
@@ -956,16 +958,16 @@ not his ruling. Put to him 2026-10-14 as a third clause for the floor; **RULED t
 tests as *argument completeness*, which says nothing about whether the sentences are true (content) or
 whether every objection has been heard (evidence).
 
-### 11.9 The sentient-silicon pair, run through the pipeline's rules by hand (2026-10-18)
+### 11.9 The sentient-silicon pair, run through the pipeline's rules by hand
 
-Two claims the keeper had called `overlaps` by topic, cut and chained under the pipeline's own rules: seven
+Run by hand on 2026-10-18. Two claims the keeper had called `overlaps` by topic, cut and chained under the pipeline's own rules: seven
 steps forward with the first blocked by an unasserted antecedent, three backward reaching one sense, the one
 resemblance a shared concept. The keeper now writes the chain before its key and refuses an overlap on a
 long or unasserted chain (`deliberus/keeper.py`). The run, the counts and the critical question that struck
 the antecedent off the path: [`the-chain-inside-a-link/sentient-silicon-pair-through-the-pipeline.md`](https://deliberus.com/docs/research/the-chain-inside-a-link/sentient-silicon-pair-through-the-pipeline); the
 rulings it opened, AM1 to AM7 in the ledger.
 
-**2026-10-24**: how the floor is checked for a machine's chain without a second reading, in code, with the trial's 25 steps read for form (8 of its form-type gaps refused, and the idle start): [one-inference-per-link.md](one-inference-per-link.md).
+How the floor is checked for a machine's chain without a second reading, in code, with the trial's 25 steps read for form (8 of its form-type gaps refused, and the idle start): [one-inference-per-link.md](one-inference-per-link.md).
 
 ## See also
 - [folded-routes-and-shared-premises.md](https://deliberus.com/docs/research/folded-routes-and-shared-premises) (2026-10-23): the inverse direction, his *collapsible inference leaps*: a path of links between two distant claims shown folded as a route, never as a link (support does not carry along a chain), with where it is weakest and what it shares with sibling routes (ledger AX4).
@@ -985,4 +987,4 @@ rulings it opened, AM1 to AM7 in the ledger.
 
 *The `CLAUDE.md` Topic Index entry that pointed here, word for word as it stood on 2026-11-15, before the index was trimmed to the warnings only it carries. The index keeps a short entry; the full text lives here.*
 
-- **"No too-large leaps" / the chain inside a link / the smallest step, and its floor / is *how strongly a reason bears* anything but relevance / when the machine writes its guesses, widens and narrows, and on what / where mechanism evidence goes** → `docs/research/the-chain-inside-a-link.md` (2026-10-10; ledger AG1 to AG5, unruled; AG6 and AG14 ruled). **RULED the same day (AG6): *"It may and should write deeper steps. But the microtasks in charge of doing so need to be quality-controlled, just like the other microtasks that are in play in Deliberus."* Do not restate the note's first answer, that below its first level the machine only finds and asks.** **Do not restate *the first level eagerly, the rest on request* as the design**: his ruling of 25 August has the whole descent worked out eagerly (`kartpaus-auto-enrichment-design.md`), ledger B2 makes separability the floor, and what the ruling of 29 September caps is how deep the machine builds on its own sentences. Counted that day: 1 link of 1,569 has anything under it (`docs/research/the-chain-inside-a-link/what_is_under_a_link.py`). **His words of 2026-10-13 (§ 10): every step the machine writes is to be *"the smallest step/inference possible, such that each step can be addressed and challenged in itself"*, with a floor of the same kind as the one for splitting.** Claude's reading: a step is at its floor when it applies one stated rule once and every doubt left is about a written sentence or is one of that kind of step's standing questions. **Do not ask a machine how strongly a link bears while nothing is written under it** (the judge's five steps mix three numbers, and four models parted on the degree alone), **and do not say that a step written out in full makes its bearing a matter of whether its sentences are true**: written 7 October, withdrawn that night, and nearly restated on the 13th. **Tried on ten links that day, on his word (§ 11; the page for him: `docs/research/the-chain-inside-a-link/ten-links-written-to-the-floor.md`).** The question that finds a leap is *describe a situation where every sentence of the step holds and its end fails*: *is anything missing?* passed all 25 steps and that question found a gap in 13. **Do not read a chain with no gap as a good link** (it says what would have to be so), and check that each step still needs the sentence it starts from, since closing gaps by adding sentences left it idle in 8 of 29 steps. One model, no person's reading yet. **RULED that day (AG14)**, asked whether smallest-step is the standard for what a machine writes under a link, as two tests, no gap and no sentence that could be removed: *"Excellent. Yes, agreed."* The arithmetic for a chain and the build are open.
+- **"No too-large leaps" / the chain inside a link / the smallest step, and its floor / is *how strongly a reason bears* anything but relevance / when the machine writes its guesses, widens and narrows, and on what / where mechanism evidence goes** → `docs/research/the-chain-inside-a-link.md` (ledger AG1 to AG5, unruled; AG6 and AG14 ruled). **RULED the same day (AG6): *"It may and should write deeper steps. But the microtasks in charge of doing so need to be quality-controlled, just like the other microtasks that are in play in Deliberus."* Do not restate the note's first answer, that below its first level the machine only finds and asks.** **Do not restate *the first level eagerly, the rest on request* as the design**: his ruling of 25 August has the whole descent worked out eagerly (`kartpaus-auto-enrichment-design.md`), ledger B2 makes separability the floor, and what the ruling of 29 September caps is how deep the machine builds on its own sentences. Counted that day: 1 link of 1,569 has anything under it (`docs/research/the-chain-inside-a-link/what_is_under_a_link.py`). **His words of 2026-10-13 (§ 10): every step the machine writes is to be *"the smallest step/inference possible, such that each step can be addressed and challenged in itself"*, with a floor of the same kind as the one for splitting.** Claude's reading: a step is at its floor when it applies one stated rule once and every doubt left is about a written sentence or is one of that kind of step's standing questions. **Do not ask a machine how strongly a link bears while nothing is written under it** (the judge's five steps mix three numbers, and four models parted on the degree alone), **and do not say that a step written out in full makes its bearing a matter of whether its sentences are true**: written 7 October, withdrawn that night, and nearly restated on the 13th. **Tried on ten links that day, on his word (§ 11; the page for him: `docs/research/the-chain-inside-a-link/ten-links-written-to-the-floor.md`).** The question that finds a leap is *describe a situation where every sentence of the step holds and its end fails*: *is anything missing?* passed all 25 steps and that question found a gap in 13. **Do not read a chain with no gap as a good link** (it says what would have to be so), and check that each step still needs the sentence it starts from, since closing gaps by adding sentences left it idle in 8 of 29 steps. One model, no person's reading yet. **RULED that day (AG14)**, asked whether smallest-step is the standard for what a machine writes under a link, as two tests, no gap and no sentence that could be removed: *"Excellent. Yes, agreed."* The arithmetic for a chain and the build are open.

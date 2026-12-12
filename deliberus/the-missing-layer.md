@@ -2,7 +2,7 @@
 
 # The Missing Layer
 
-*Civilization has infrastructure for conclusions, for quality control, for agreement-shape, and for procedure. It never built the layer for reasoning itself. That is the slot Deliberus fills.*
+*Civilization has infrastructure for conclusions, for quality control, for agreement-shape, and for procedure. Outside mathematics, it never built the layer for reasoning itself. That is the slot Deliberus is built for.*
 
 ## What already exists
 
@@ -22,13 +22,15 @@
 
 Infrastructure for the reasoning layer itself: durable, shared, inspectable structure for WHY. What supports what. What attacks what. Which concepts are contested. Which premises were never stated. What evidence would actually move a claim.
 
-Nothing in the list above extracts reasoning at scale, connects it across sources, and computes over it. And one property is missing from the entire landscape: **none of it keeps itself honest**. Peer review does not review itself. Encyclopedias do not measure their own flattening. No market checks whether its question crushed the disagreement it priced. An infrastructure layer that audits its own distortions has no precedent at all.
+Nothing in the list above extracts reasoning at scale, connects it across sources, and computes over it. (Mathematics is the exception. Open proof libraries hold the reasoning itself, and a machine checks it. Contested questions, where nobody can hand you a proof, have nothing like it.) And one property is hard to find anywhere: **measuring what the medium itself does to the reasoning it carries.** Courts have appeal, science has replication, a ledger has to balance. But encyclopedias do not measure their own flattening, and no market checks whether its question crushed the disagreement it priced.
 
 ## The claim
 
 Deliberus is not a better member of an existing class. It is built for the empty slot.
 
-Give it a text, a PDF, or a question, and it extracts the reasoning into a shared graph of atomic claims: structure is output, never demanded as input. That holds fully at the door, where you speak or paste. Deeper down, where a disagreement is taken apart, it is still being built. Claim strength is computed from the graph by published argumentation mathematics, never by a model's opinion, so a score is always exactly the state of the arguments and anyone can change it by arguing back. And the platform keeps itself honest: a disagreement-preservation instrument measures whether its own AI passes flattened real contestation, a completeness oracle shows how much of a claim's support is actually exposed, and what it says about where a disagreement stands is read from the claims, dated, and changes when the claims do.
+Give it a text or a PDF, and it extracts the reasoning into a shared graph of atomic claims: structure is output, never demanded as input. That holds fully at the door, where you speak or paste. Deeper down, where a disagreement is taken apart, it is still being built. Ask it a question, and it answers from what the graph already holds. How strong a claim stands is computed from its reasons: how likely each one is, and how relevant. So the score is the state of the arguments, and anyone can change it by arguing back. A machine may propose how relevant a reason is, and that proposal can be argued with too. And the platform keeps itself honest: one instrument measures whether its own AI flattened real disagreement, another shows how much of a claim's support is actually exposed, and what it says about where a disagreement stands is read from the claims, dated, and changes when the claims do. Those checks have a limit of their own, since the models that check are often of the same kind as the models that write ([open problem 7](open-problems.md)).
+
+The same structure serves the other half of the work. Laying reasons open tells you *what* somebody thinks. Seeing the map through their choices, with a [worldview lens](worldview-lenses.md), is how you begin to understand *why*. That half is designed and not yet built.
 
 Markets made the WHAT of cooperation legible through prices. This layer makes the WHY legible through arguments.
 
@@ -40,7 +42,7 @@ Not for lack of trying: forty years of argument-mapping tools attacked it (see t
 
 Claiming an empty slot is cheap; occupying it is measured. The platform ships the instruments that can falsify its own claim (preservation checks, completeness oracles, readings anyone can change by arguing), and the [frontier](frontier.md) tracks what has actually been demonstrated.
 
-**What "measured" means here was corrected in August 2026, because the obvious version of it is the wrong unit.** This page used to close on the pre-registered group evaluations as *the only question that finally matters: do people reason demonstrably better on this substrate?* Those evaluations are real, still planned, and kept for a specific job that the corrected framing makes clearer rather than smaller: **justification and failure-detection run in opposite directions.** A library is not justified by whether one borrower reads better — and a library that reliably made its borrowers worse would still be a bad library. Asking whether people reason better on this substrate is the wrong instrument for the first question and the right one for the second, which is why it stays. The warrant sits elsewhere, and this project's own economics had already said where: a mapped premise costs a great deal once and nothing thereafter, so value scales with how much of the contested space is covered rather than with how many people pass through. The fitting measures are therefore collective: coverage, whether mapped concepts get reused across unrelated debates, whether reasoning stays reachable, whether the marginal cost of walking a disagreement down falls as the corpus grows, and whether the [residue map](convergence.md) moves.
+**What "measured" means here, because the obvious version of it is the wrong unit.** The obvious question is *do people reason demonstrably better on this substrate?* Group evaluations registered in advance will ask it, and they are planned for one specific job: **justification and failure-detection run in opposite directions.** A library is not justified by whether one borrower reads better — and a library that reliably made its borrowers worse would still be a bad library. Asking whether people reason better on this substrate is the wrong instrument for the first question and the right one for the second, which is why it stays. The warrant sits elsewhere, and this project's own economics had already said where: a mapped premise costs a great deal once and nothing thereafter, so value scales with how much of the contested space is covered rather than with how many people pass through. The fitting measures are therefore collective: coverage, whether mapped concepts get reused across unrelated debates, whether reasoning stays reachable, whether the marginal cost of walking a disagreement down falls as the corpus grows, and whether the [horizon map](convergence.md), which shows where shared mapping ends, moves.
 
 That is not a way out of being wrong. Every one of those can come out badly, and one already does: concept reuse across the corpus is healthy while reuse at the level of individual claims is close to absent. A layer is proven by use, not by argument.
 
@@ -52,15 +54,9 @@ That is not a way out of being wrong. Every one of those can come out badly, and
 
 ---
 
-**Positioning sharpening (2026-08-30, from the saturation research)**: measured twice, machine
+**Positioning sharpening (from the saturation research)**: measured twice, machine
 summarization kills the long tail of arguments — minority perspectives, dissents, the implicit
 crux — which is exactly where deliberative value concentrates. Every conclusions-layer product is
 a summarizer and inherits that; **a claim graph is the tail-preserving structure**, and its own
 summary doors stay honest only through the inspectable-synthesis machinery. Full evidence:
 [research/saturation-and-the-long-tail.md](https://deliberus.com/docs/research/saturation-and-the-long-tail).
-
-## From the Topic Index
-
-*The `CLAUDE.md` Topic Index entry that pointed here, word for word as it stood on 2026-11-15, before the index was trimmed to the warnings only it carries. The index keeps a short entry; the full text lives here.*
-
-- **Positioning / "what class is Deliberus" (missing-layer taxonomy)** → `docs/the-missing-layer.md`: what epistemic infrastructure exists vs the reasoning layer that does not. Claim the empty SLOT, never "first of its class"; headline register "keeps itself honest", never "measures its own distortions". Woven into all funding drafts 2026-07-08.
