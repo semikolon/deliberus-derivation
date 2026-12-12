@@ -82,6 +82,20 @@ claims; in nine pairs the shared claim stands under a reason for and a reason ag
 have been read independent and only the best counts. It is a cost that *grows* as designed: reuse of claims is what Deliberus is for, and every reuse is
 a shared root.
 
+**What the ruled guard does, and leaves** (AX2, code reads the graph before a model reads a pair; built). Each exact value comes from a small world
+where everything can be counted:
+
+| Two or three reasons for one claim | added in full | AX2 | right |
+|---|---|---|---|
+| three outlets repeating one interview at 0.90 | 0.999 | 0.988 | 0.90 |
+| two reasons at 0.8, the second wholly the first over again | 0.94 | 0.80 | 0.80 |
+| the same two, a tenth of the second coming from the first | 0.94 | 0.80 | 0.92 |
+
+So a fixed overlap is far too little for the first case, and *count the better one* too much for the last, where a very weak link written from one of
+somebody's reasons to the other would take away nearly all the second one adds. Both lack the size of what is shared. Over all small worlds the rule is still a good one
+where one reason supports the other (7 % of states badly off, 20 % without it), and does little for a shared ground (16 % against 18 %;
+[imagining-what-is-not-on-the-map.md](https://deliberus.com/docs/research/imagining-what-is-not-on-the-map) § 5a). Nothing on the live graph reads wrong by this today, since no pair has been read independent.
+
 **The first cure is already ruled, and is better where it fits: draw the map so that nothing is shared.** The three outlets are signs of one interview, so
 they go under it, and the interview supports the conclusion once (Q42, a shared doubt becomes a claim between; AM19, a common cause as the middle). An
 outside reader pointed this out; the first version of this note had missed it. What redrawing cannot absorb is a claim that is a ground of two
@@ -89,7 +103,9 @@ reasons which each have grounds of their own: *Swedish authorities already use a
 
 **For those, the cure the field found** is to stop passing the strength alone. Either evaluate the label, or work the conclusion out once with the shared
 claim true and once with it false, and weigh the two by how likely it is. The second is what the what-if computation already does when it
-holds a claim. It takes for granted that the two reasons are independent once the shared claim is settled, which nothing records, so the result says so beside it. It also has no price for an attacker: a trivial claim slipped in under both of somebody's reasons moves neither, so it changes nothing,
+holds a claim. ⚠ *Not enough by itself, found when it was run in every small world instead of in the one example above: with each link bearing as much as before, it is further off than the rule already built. It needs two things
+more, how much each reason still tells with the shared claim known (BC8, a consideration counts once) and how likely the shared claim is given what is known above it (the backward reading, AU14); with both it is
+nearly exact. The interview came out right only because every link in it was complete.* It takes for granted that the two reasons are independent once the shared claim is settled, which nothing records, so the result says so beside it. It also has no price for an attacker: a trivial claim slipped in under both of somebody's reasons moves neither, so it changes nothing,
 where a rule of *shared root, so count only one* would let anybody stop an opponent's reasons from adding.
 
 ## 3. A failure of imagination, or of arithmetic?
@@ -155,15 +171,16 @@ From its public pages only.
 - **Margins of error do not travel by themselves.** The pages want *"margin of error"* and *"the odds of certain events happening"*. If each statement
   carries one and the next is computed from it, § 2 applies in full.
 - **A strict network says little until it knows which premises belong together.** The label of *Sweden should set up an AI safety institute* on our own
-  graph is 36 single beliefs, any one enough, because we hardly ever record a rule and its premises as one argument. That is our gap (BI3, an argument has an identity of
-  its own, open), and the thing Derivation starts from.
+  graph is 36 single beliefs, any one enough, because on the reasons of ordinary claims nobody has yet read which premises belong to one argument. The place for it is ruled and in use
+  (an argument is premises its rule needs together, Q38 and Q49; marked under 211 claims, 209 of them claims about a step), so what is missing is the reading, which is what Derivation starts from.
+  *(⚠ This first said *our gap (BI3)*, which takes an open question on how an argument is stored for the argument's absence: `the-kind-of-mistake-we-make.md` § 11.)*
 
 ## 6. What to try
 
 1. **Guard the sum.** Code looks for a claim beneath two reasons before any model reads them: ruled on 24 October (AX2, code reads the graph before a model
-   reads a pair), which this note first missed, and unbuilt. Where they are signs of it, it goes between (Q42). Else AX2 counts the pair as partly one story, at
-   a fixed overlap; what this note adds is that the size can be worked out instead: code works the conclusion out with it held true and false: 0.90 in the case
-   of the three reports. No model; 34 pairs today. Owed before the independence sweep runs over the live graph.
+   reads a pair), which this note first missed, and built since. Where they are signs of it, it goes between (Q42). Else AX2 counts the pair as partly one story, at
+   a fixed overlap. The size can be worked out instead, with the shared claim held true and held false, once each link has been read with that claim known (§ 2, the ⚠): a question to
+   the relevance judge at the 20 pairs code finds today, not a change to how strengths add. It waits on BC8's build; the independence sweep need not wait for it, only for premises to be grouped into arguments.
 2. **The label on a page**: *what you would have to believe*, for one conclusion whose arguments are recorded whole. The conclusion three camps reach by three roads
    is the one to show first.
 3. **With Derivation**: one small argument as a map of premises needed together, read three ways: strictly by Derivation, by weakest link, and as a degree

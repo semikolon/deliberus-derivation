@@ -1,6 +1,6 @@
 # Deliberus: positions waiting for a ruling
 
-Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 452 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
+Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 448 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
 
 ## Arc A — Measurement: extraction speed and the live-session budget
 
@@ -460,6 +460,7 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 - **AM13** Which rulings on rules and their exceptions the keeper's grounding block should carry.
 - **AM16** How the inferences a microtask writes are checked beyond their form, and who writes the logic.
 - **AM17** What happens when code refuses an inference a microtask wrote.
+- **AM24** Which microtask decides that two claims have nothing to do with each other, when claims from two texts are linked.
 - **AM4** Giving each voice in a walkthrough's cast one value of its own to hold.
 
 ## Arc AN — causes of belief and the three minds: where the psychology of motivated reasoning goes in the graph (2026-10-19)
@@ -581,17 +582,14 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 
 ## Arc BI — a generalization and its cases, calibrated from both ends: reflective equilibrium in the graph and in how we work (2026-11-06)
 
-- **BI3** Whether an argument (premises its rule needs together) is stored as an object with its premises, or only as pairwise readings between reasons.
+- **BI3** Arguments (premises their rule needs together) are ruled and recorded, marked pair by pair between premises; open is only whether each is also stored as an object of its own.
 
 ## Arc BJ — points of entry: every door into the graph, every home an act files in, and what crosses between the levels (2026-11-07)
 
-- **BJ1** Whether a reason a person types into the decompose box should be filed as a part or sorted first and filed as support.
-- **BJ2** Whether an objection that a reason does not bear on its claim is routed to the link's relevance claim from every door it enters by.
 - **BJ3** Whether every stored value that code could recompute carries the version of its inputs, or is recomputed on read, so that it cannot go stale unseen.
 - **BJ4** Whether a tie stored on both a link and the claim it names is written by one function and checked by one test.
 - **BJ5** Whether a guard that protects a kind of node sits in the store, where every door passes, rather than on each route that remembers it.
 - **BJ6** Where a first claim about Deliberus itself would enter the graph, chosen for what it teaches about the microtasks rather than for completeness.
-- **BJ7** How an objection to a reason is sorted to its home: the reason, the link's relevance claim, or a reason of its own against the claim.
 
 ## Arc BK — arguing a reference class: how a claim's prior, its reference class and its membership show on the page (2026-11-08)
 
@@ -599,6 +597,10 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 - **BK2** What a person's proposal that a claim belongs to another reference class does to the claim's prior.
 - **BK3** What the wheel map shows when the focused claim is a reference class.
 - **BK4** Whether the sentence a new membership claim is minted with is reworded for strangers.
+
+## Arc BL — the core data model: *listen to the architecture*, parsimony, and what a comparison produces (2026-11-09)
+
+- **BL9** What parsimony means for the interface, and when a new button, box, page, mark or word is let in.
 
 ## Arc BN — conditional decisions and commitments: what *if P, I will do Q* is in the graph (2026-12-11)
 
@@ -621,9 +623,3 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 - **BP2** What the strength calculus does when two reasons for or against one claim rest on a claim they have in common.
 - **BP3** What happens at a link that reads a sign when the graph also records something else that causes the sign.
 - **BP4** What stands beside a claim's strength to say how much of the question has been shown at all.
-
-## Arc BQ — what somebody might put in: nothing thrown away, some of it to a person first, and no source that is ourselves (2026-12-12)
-
-- **BQ1** What a person gets back when something they said holds nothing the map can store.
-- **BQ2** Which contributions wait for a person before anybody else can read them, and the one exception to nothing being removed.
-- **BQ3** What a text counts for when it got what it says from Deliberus.

@@ -15,10 +15,10 @@ Where we are: a debate becomes claims and the links between them, and nothing in
 - **Claims are the unit.** A question that frames a debate is its own node, answered by the rival positions. Being an answer adds no evidence.
 - **Split until nothing separable is still bundled.** A machine may split a claim; the cut is marked and can be undone, and anything the machine *added* waits for a person.
 - **A part is not a reason.** A part is what a claim says; a reason argues for it. Only reasons move how strong a claim is. What a claim takes for granted is neither, and becomes a claim of its own.
-- **A reason moves its claim by two things:** how likely it is, and how relevant. Relevance is argued, never voted. Independent reasons add up; reasons that tell one story count once. Reading the links backward, from a claim to its likelier reasons, changes no strength and stands on no page yet.
+- **A reason moves its claim by two things:** how likely it is, and how relevant. Relevance is argued, never voted: you can grant a reason and object to the step from it. Independent reasons add up; reasons that tell one story count once. Reading links backward, from claim to reasons, changes no strength.
 - **Every claim starts from a prior,** read from the kind of claim it is, the same for every reader.
 - **A generalization carries one number.** Its "usually" is made exact in words, and each case filed under it counts once.
-- **An analogy is kept as its pattern.** When a person confirms that two arguments run on one mechanism, the shared pattern becomes a claim with both filed under it. What it would carry from one to the other, and the strongest case against it, are claims of their own. One pair so far.
+- **An analogy is kept as its pattern.** When a person confirms that two arguments run on one mechanism, the shared pattern becomes a claim with both filed under it. What it would carry over, and the strongest case against it, are claims of their own. One pair so far, three published comparisons waiting.
 - **Where a disagreement ends is read fresh each time,** never stamped on it, and no ending is a dead end.
 - **Lessons from real debates:** the crux usually goes unsaid by at least one side, and every category scheme breaks on the next kind of material, so every machine choice has a "none of these" answer.
 
@@ -39,7 +39,7 @@ Read more: [UX principles](https://deliberus.com/docs/ux-principles) · [Curiosi
 
 ## Who it is for
 
-Where we are: we talk about Deliberus widely. A friend side by side comes first, as soon as the way in shows them their own words turning into structure; inviting everyone waits until it is ready.
+Where we are: we talk about Deliberus widely. A friend side by side comes first: two people talk and their words turn into a map ([a recorded talk](https://deliberus.com/together)). Inviting everyone waits until it is ready.
 
 - **The pitch:** civilization has infrastructure for conclusions, for quality control and for procedure, and none for reasoning itself. Deliberus claims that empty slot.
 - **Why now:** machines already out-persuade expert humans. The answer is not faster decisions but checking that keeps pace with persuasion.

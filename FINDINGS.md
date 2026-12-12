@@ -71,3 +71,8 @@ our arithmetic is right. It goes wrong exactly where one thing has two causes. F
 itself says nothing about burglars, and that the alarm is weighed against how likely it already was. Then it's exact. The program is
 `docs/research/imagining-what-is-not-on-the-map/small_worlds.py` in Deliberus, and it needs no AI.
 **For Derivation:** how do you write that one thing can have two causes, so that learning of one makes the other less likely?
+
+**2026-12-12 · Deliberus side · correction of the paragraph above, [K] from the same kind of run.** "Every way three statements can hang together" was seven ways of ten. The three we left out are
+the ones where the two reasons are also linked to each other. We've now tried those, and four statements: 108,400 cases. The cure our note gave for a premise two reasons share, working
+the answer out once with it true and once with it false, isn't enough by itself. It also has to ask how much the second reason still tells you once you know the first. If Ana says it rained and
+Ben heard it from Ana, Ben adds nothing. If he was there himself, he adds as much as ever.
