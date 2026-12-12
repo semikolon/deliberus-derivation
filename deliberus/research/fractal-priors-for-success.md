@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/fractal-priors-for-success by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/fractal-priors-for-success by scripts/sync_deliberus.py. The site is the source. -->
 
 # Fractal Priors for Success: What Patterns at Other Scales Say About Whether This Wins
 

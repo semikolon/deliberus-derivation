@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/one-derivation-many-readings by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/one-derivation-many-readings by scripts/sync_deliberus.py. The site is the source. -->
 
 # One derivation, many readings: what strict logic, worldview lenses and best guesses have in common
 

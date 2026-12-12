@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/tools-for-checking-inferences by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/tools-for-checking-inferences by scripts/sync_deliberus.py. The site is the source. -->
 
 # What software exists to check an inference, kind by kind
 
@@ -122,7 +122,7 @@ figure, from published prompting, is a few in a hundred for fully atomic chains 
 Unbuilt, all of it, except the guard for several rules on one case (§ 7). The first measurement, when his hold on keeper runs lifts, is how often the writer fills
 the slots so they pass, before and after the checker talks back.
 
-## 7. Several rules for one case: built, ruled 2026-10-24
+## 7. Several rules for one case: built and ruled
 
 The red-sky trial of § 3 showed the trap: two statistical generalizations with one conclusion make ProbLog combine
 them by noisy-or (0.732, above both rules), an independence it never states. Both signs can come from one
@@ -147,7 +147,7 @@ statistical generalizations in slots (AM16, open), and clingo's side, two normic
 ProbLog is not a project dependency; the module emits ProbLog text and computes no engine itself. clingo became one
 on 2026-10-26, for strict chains (§ 8).
 
-## 8. Where else clingo, and which model calls it could spare (2026-10-26)
+## 8. Where else clingo, and which model calls it could spare
 
 His question, after the strict check was built (`deliberus/inference_form.py`, ledger AX5): *"Should clingo be used in
 other places in Deliberus perhaps also? Does it make any model calls, current or planned/proposed/ruled in the ledger,

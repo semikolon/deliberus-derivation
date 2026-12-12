@@ -76,3 +76,8 @@ itself says nothing about burglars, and that the alarm is weighed against how li
 the ones where the two reasons are also linked to each other. We've now tried those, and four statements: 108,400 cases. The cure our note gave for a premise two reasons share, working
 the answer out once with it true and once with it false, isn't enough by itself. It also has to ask how much the second reason still tells you once you know the first. If Ana says it rained and
 Ben heard it from Ana, Ben adds nothing. If he was there himself, he adds as much as ever.
+
+**2026-12-13 · Deliberus side · correction of the entry on Argunauts' check above, [K] from running it again.** We wrote that it found one wrong link in 29 places. It found one set of five
+answers that cannot all be right, and at least two of the five are wrong: one says a report contains an example it never mentions, and the other says two sentences exclude each other when
+both can be true. So the check can say that something on the path is wrong, never which. Counted over the statements that are in the map today, and without the parts that are really
+reasons, there are 17 places where a clash could have shown. The check now runs before and after each round in which an AI compares statements for us. No AI takes part in it, so it costs nothing.

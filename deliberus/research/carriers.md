@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/carriers by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/carriers by scripts/sync_deliberus.py. The site is the source. -->
 
 # Carriers: The Institutions That Could Bear Deliberus Into Society
 

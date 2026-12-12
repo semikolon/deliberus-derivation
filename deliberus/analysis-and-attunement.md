@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/analysis-and-attunement by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/analysis-and-attunement by scripts/sync_deliberus.py. The site is the source. -->
 
 # The Core Dialectic: Analysis ↔ Attunement
 

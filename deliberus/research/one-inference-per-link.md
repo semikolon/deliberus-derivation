@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/one-inference-per-link by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/one-inference-per-link by scripts/sync_deliberus.py. The site is the source. -->
 
 # One inference per link: how to make the keeper's chain provably small, without asking twice
 
@@ -10,7 +10,7 @@ reading of a step here is Claude's unless it names another reader.*
 
 *Where it stands (2026-10-26, late): built in the keeper and measured on real pairs; § 9 has the build, every run and what is still open (AM14, AM20, AM21, AM22).*
 
-**Since 2026-10-26** the form check is package code, `deliberus/inference_form.py` (the trial scripts here import it),
+The form check is package code, `deliberus/inference_form.py` (the trial scripts here import it),
 with a sixth check: a declared premise that restates the conclusion is refused. Strict chains of more than one rule
 application go to clingo there (ledger AX5, ruled). No microtask calls it yet; writing rules in slots is AM14, open.
 
@@ -22,7 +22,7 @@ the rule does not name its own case, and that each case is the first claim, an e
 premise declared as new. A leap then cannot pass in the arrow. It can only sit in a rule written in the
 open, which is a claim anyone can attack, and whose exceptions count by the rulings on rules.
 
-**Tested on the floor trial's 25 recorded steps** (13 October, each labelled gap or no gap by that trial's
+**Tested on the floor trial's 25 recorded steps** (each labelled gap or no gap by that trial's
 reader, a model asked the refutation question): the form check, read by hand, refuses all 8 steps whose
 gap is that the conclusion says more than the rule's outcome or the condition is not stated, and refuses
 one step the reader passed, whose starting claim is idle (the second test of the ruled floor). The reader's
@@ -269,7 +269,7 @@ In order of dependency.
 - AM13 and AM14 as revised.
 - When the hold on keeper runs ends, and whether recommendation 5 is the first run after it.
 
-## 8. Every kind of inference, and the method each owes (2026-10-24, second pass)
+## 8. Every kind of inference, and the method each owes
 
 His question, verbatim: *"Just say what's generally hard for modern models to do and what the right thing is to
 do here for all kinds of inferences that are logically possible? And following the method that we've ruled for
@@ -324,9 +324,9 @@ move them over time.
 kind's form, checked in code; the method on rules goes in the pass's grounding (AM13). Unbuilt; the writer's
 compliance is measured after his hold.
 
-**2026-10-24, later.** What software exists for each kind, and the design it points to (code compiles the filled slots into clingo or ProbLog, so the model never writes logic; refusals go back to the writer a few rounds): `tools-for-checking-inferences.md`, ledger AM16 and AM17, open. One piece is ruled and built the same night: several statistical generalizations for one case never reach an engine together, the narrowest counted reference class answers alone, and otherwise the rules combine by the graph's own rule (AM18, no engine combines two rules for one case; `deliberus/rules_for_one_case.py`; the tools note § 7).
+What software exists for each kind, and the design it points to (code compiles the filled slots into clingo or ProbLog, so the model never writes logic; refusals go back to the writer a few rounds): `tools-for-checking-inferences.md`, ledger AM16 and AM17, open. One piece is ruled and built the same night: several statistical generalizations for one case never reach an engine together, the narrowest counted reference class answers alone, and otherwise the rules combine by the graph's own rule (AM18, no engine combines two rules for one case; `deliberus/rules_for_one_case.py`; the tools note § 7).
 
-## 9. The keeper's chain in slots, built and run (2026-10-26)
+## 9. The keeper's chain in slots, built and run
 
 **Built** the night AM14 was ruled (*"Rule it and build it!"*): `deliberus/keeper.py` (`ChainLink`, `derive`,
 `form_faults`, one round back), checks in `deliberus/inference_form.py`, tests in `tests/test_keeper_slots.py`.
@@ -404,7 +404,7 @@ model gives on two runs. Two `opposes` pairs came back first with no chain, like
 Kept: the calm wording and the order (caching is its own reason); the examples stay until a set of pairs that
 the prompt does not show can measure them.
 
-**Subjects given and a held-out set, stopped by the spending cap (2026-10-26, about 03:05).** On his *"yes"* the
+**Subjects given and a held-out set, stopped by the spending cap.** On his *"yes"* the
 bare-word pairs became *She is happy.* / *She is not happy.* and *She is sad.*, and the nine real pairs of the first
 keeper stickprov became a held-out set (`tests/fixtures/microtask_cases/keeper-held-out.json`; only pair 1 is judged
 by him, so it measures the first-time form rate). The run stopped after ten pairs at the router's own daily cap of
@@ -416,7 +416,7 @@ came back `FAILED` and say nothing. Rerun both after midnight, or with the cap r
 the twenty, **the expected key on 19 and right first time on 18** (the keeper before slots: 20 of 20). The one lost
 is the Swedish pair whose claims name different subjects (*befintliga strukturer* against *ett nytt institut*):
 `cant_tell`, no rule to apply. Both subject pairs now name `opposes`. **On the held-out nine, right first time on 7,
-passing after the round back on 8.** The keys moved: five of nine are now `unrelated` (one on 18 October), and pair 1,
+passing after the round back on 8.** The keys moved: five of nine are now `unrelated` (one was before the slots), and pair 1,
 which he judged too different to be the same, is still `same`. Whether the other moves are right is his to judge,
 case by case (`…-held-out.jsonl`, with the 18 October key beside each).
 
@@ -428,7 +428,7 @@ else* (BC9); asked to word the question as before either answer, the minimum-wag
 with the minimum wage?* and the Swedish one still named both. Code checks only that a question is written and ends
 in a question mark; whether it names its answers is not checked yet.
 
-## Held-out pair 1, counted by inference (2026-10-27, Claude's reading, his verdict pending)
+## Held-out pair 1, counted by inference (Claude's reading, his verdict pending)
 
 His question: *"How many atomic logical inferences separate them?"* A: *a piece of information becomes consciously
 accessible when it gains entry to a small shared channel, the workspace* (the Anthropic text's rendering of global
@@ -465,7 +465,7 @@ condition, the outcome and the scope, writing each bridge as a claim; `same` whe
 containment when they all run one way, and otherwise the parts they share, here the theory's tie between the
 workspace and consciousness. Neither the old key (`same`) nor the prompt as written (`unrelated`) says that.
 
-**His answer, and what it corrects (2026-10-27):** *"Yeah. Well there's certainly an ANALOGY here, and "unrelated" is
+**His answer, and what it corrects:** *"Yeah. Well there's certainly an ANALOGY here, and "unrelated" is
 thus not really true, but..."* The engine's count answers whether one claim follows from the other, which is the
 question for `same` and containment. Bearing is a different question: does establishing one change the other's
 probability (the Carnap line in the keeper's prompt)? An analogy does that in one inference, so the prompt's gate rule
@@ -487,12 +487,12 @@ so the blessed seven-key set needs no new key. Rejected: a key of its own for an
 blessed set for a case `overlaps` already holds once the respect is written. ⚠ Withdrawn the same evening: `overlaps` relates what two claims say, and an analogy relates two
 cases through a shared pattern (ruling S6), so an analogy is recorded beside the key, not under it ([overlaps-and-analogy.md](https://deliberus.com/docs/research/overlaps-and-analogy)).
 
-## 10. DeepA2 and its successors, field by field (2026-12-12)
+## 10. DeepA2 and its successors, field by field
 
 His word, on DeepA2 being worth reading before the slots are fixed: *"ok look into it"*. Read: the paper whole (Betz
 and Richardson, arXiv:2110.01509), its data structure and metrics, and in the successor, Argunauts, the checks
 (`argdown-feedback`) and the design notes up to December 2026 (`argunauts-starter`, RFCs 0005, 0007, 0019 and the first
-part of 0017). Every proposal here is unruled and not a ledger row.
+part of 0017). Addition 2 is built on his word; the other two are unruled, and none is a ledger row.
 
 **The same design, reached separately.** A text's argument written out as numbered sentences, the model kept to words
 where words are enough, a solver for the part that has a form, and the same two tests of a strict step: the end
@@ -508,7 +508,7 @@ follows, and no premise is idle.
 | one step checked alone, and the whole | both | both |
 | an idle premise | refused | refused (strict chains) |
 | **premises that contradict each other** | refused | not checked: from a contradiction everything follows, so a strict chain with one would pass |
-| **answers that cannot all be true together** | checked over the whole map | not checked |
+| **answers that cannot all be true together** | checked over the whole map | checked, as standing work (addition 2) |
 
 **1. The author's own words for a sentence under a link.** Passage: *The bakery failed its inspection, and any place
 that fails loses its licence until it is inspected again.* The rule *a business that fails a hygiene inspection loses its
@@ -519,13 +519,31 @@ neither. It fits AM21 (*a microtask writes nothing twice*, ruled), since only th
 can vouch for them, and it gives AX3 (*a reported belief is written down to its basis*) its mark *reconstructed* from a
 check instead of a say-so. It needs the passage in the prompt, which AM9 (*the keeper reads a pair in its game*) asks for.
 
-**2. Which answers cannot all be right together: built here, read only, no model call.** The successor gives each
-statement one true-or-false letter, adds what each link says about truth, and asks a solver whether all can hold
-(RFC 0005 § 5.5). No formula is needed, only knowing which statement is which. The keeper's keys say as much: *same*, two
-claims stand or fall together; *contains*, the whole says its parts; *opposes*, not both. Tried on the record
-(`one-inference-per-link/joint_check.py`, which first proves on made-up answers that it fires): 1,299 pairs with an
-answer, 8,116 live part-of links, **29 claims where a clash could have shown, and 1 that did**. Five records lead to it, all
-from the machine-consciousness map, four of them the keeper's answers of 6 and 7 October:
+**2. Which answers cannot all be right together: standing work, with no model call.** His word on the offer, 2026-12-13:
+*"Yes, make it a standing check"*. The successor gives each statement one true-or-false letter, adds what each link says
+about truth, and asks a solver whether all can hold (RFC 0005 § 5.5). No formula is needed, only knowing which statement
+is which. The keeper's keys say as much: *same*, two claims stand or fall together; *contains*, the whole says its parts;
+*opposes*, not both. The check is `deliberus/joint_check.py`, shown by `scripts/standing_work.py clashes`.
+
+*What it does.* Every sweep of the keeper runs it before it plans and after it reads, linking a source by hand
+(`scripts/link_source.py`) runs it at its end, and the report prints its count.
+Where one claim would say two things read as opposed, at least one answer on the way is wrong, or the claim contradicts
+itself; the check never says which. So it orders and decides nothing (T15, a likely sign may only order the work):
+
+- A reading made under older instructions comes first in the keeper's next sweep, the opposed pair included. That pair
+  was on no queue before: an opposition gets an attack link and no resemblance link, and the queue is drawn from
+  resemblance links.
+- A reading made under today's instructions is not asked again. The same question to the same model is no second
+  witness (R7), and he has called repeated calls *"a copout"* (AM17).
+- Where no reading on the path will be made again, the clash is a person's. They say which answer is wrong
+  (`scripts/versions.py take READING disagree`), and the check leaves that answer out from then on. Nothing new is stored.
+- Left out of *the whole says its parts*: the sentences a machine wrote under a link (AG12), a part a reading has
+  proposed is none, and a part a person added on a claim page, since 28 of the first 39 were reasons filed as parts.
+- The count always comes with the number of places where a clash could have shown. Today that is small, which ends as
+  more pairs are read.
+
+*What it found*, on the live graph (measured 2026-12-13: 1,247 answered pairs, 7,954 part links): **17 places where a
+clash could have shown, and 1 that did**. Its records are from the machine-consciousness map:
 
 1. *The J-lens is an imperfect method …* has as a part *the J-lens can only identify concepts that correspond to a single token*;
 2. the same claim has as a part *the researchers do not know what decides which concepts enter the J-space*, which **contains** *Seth reports that the team found signatures of a mental workspace*;
@@ -533,13 +551,20 @@ from the machine-consciousness map, four of them the keeper's answers of 6 and 7
 4. that example **contains** *the mental workspace contained a variety of words and phrases*;
 5. *a variety of words and phrases* **opposes** *only concepts of a single token*.
 
-So one claim would say two things that exclude each other. The third record is the wrong one, and the keeper's own reason
-shows how: it calls the example *a supporting instance* of the broader claim, and *contains* means that the one says
-everything the other says. Seth's report says nothing about a medication dose. Read alone, the answer looked sound; nothing
-but the other four could show it. No chain of *same* is longer than two claims yet, so the
-half of the check that tests sameness has had nothing to test: a limit of today, which ends as more pairs are read.
-Proposed: run it as a standing check in code after the keeper and the splitter; a clash queues the pairs on its path to be
-read again, and the check itself changes nothing.
+The third answer is wrong, and the keeper's own reason shows how: it calls the example *a supporting instance* of the
+broader claim, and *contains* means that the one says everything the other says. Seth's report says nothing about a
+medication dose. ⚠ This note first called it the only wrong one. Another session had read the fifth pair among those the
+keeper called opposed and found the two compatible
+([one-challenge-one-home.md](https://deliberus.com/docs/research/one-challenge-one-home) § 4f, its pair 26): a workspace can hold many single-token words.
+So at least two answers of five are wrong, which is why the opposed pair is a suspect like the rest. Read alone, each
+answer looked sound; only the others could show it. No sweep can mend this one: two of its claims have been held at the
+splitter for a person and one has been cut since, so it waits for a person, and the two commands are in `TODO.md`.
+
+*Beside it, a fault mended.* The sweep counted its cap before it set aside the pairs whose claims the splitter has not
+read. Read in the order found, the first 60 pairs of the queue are such pairs, so a sweep of four calls read nothing,
+every time; in the usual order 17 are passed over to find two. A held pair now gives its place to the next.
+
+No chain of *same* is longer than two claims yet, so the half of the check that tests sameness has had nothing to test.
 
 **3. Premises that exclude each other, inside one strict chain.** The same check over the chain's own sentences, once
 its premises have keys between them. Not worth building before a strict chain with three or more premises exists.

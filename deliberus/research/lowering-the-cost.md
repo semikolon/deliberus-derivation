@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/lowering-the-cost by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/lowering-the-cost by scripts/sync_deliberus.py. The site is the source. -->
 
 # Lowering the Cost: What Reduces the Price of Understanding Another Mind
 

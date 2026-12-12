@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/research/writing-out-the-unwritten by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/research/writing-out-the-unwritten by scripts/sync_deliberus.py. The site is the source. -->
 
 # Writing out the unwritten: every link written out in full, and the writing checked
 

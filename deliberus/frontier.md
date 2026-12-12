@@ -1,4 +1,4 @@
-<!-- Copied 2026-12-12 from https://deliberus.com/docs/frontier by scripts/sync_deliberus.py. The site is the source. -->
+<!-- Copied 2026-12-13 from https://deliberus.com/docs/frontier by scripts/sync_deliberus.py. The site is the source. -->
 
 # Frontier: Where Our Thinking Is Right Now
 
@@ -65,12 +65,13 @@ Where we are: Deliberus lowers the cost of understanding why another mind holds 
 
 - **Public epistemic infrastructure with a wager that can lose:** legibility is the guaranteed floor; convergence is the bet, and the map can show it failing.
 - **Coherence has to be imposed, not hoped for.** A wiki needs an editor to notice a contradiction; here the links make it computable.
+- **Why keep a record when models can reason?** A model holds what people wrote as one average that nobody holds; a person is one voice in it. The record keeps the voices apart, each claim with an address and a holder. Compute wins where trying is cheap; the largest decisions get one try.
 - **Every field that hit this wall built a process, not an algorithm.** The risk moves from "no algorithm can do this" to "nobody shows up to judge".
 - **Each step up in scale adds an adversary.** Nothing here has yet faced a motivated stakeholder, let alone a strategic one.
 - **The machine carries the work, people check it.** Two things cannot be seen from inside: what nobody has said, and that the whole frame is wrong. Both take somebody who stands somewhere else.
 - **Still owed:** a written constitution for how the project governs itself.
 
-Read more: [Vision](vision.md) · [Convergence](convergence.md) · [Bridging](bridging.md)
+Read more: [Vision](vision.md) · [Convergence](convergence.md) · [Bridging](bridging.md) · [A record and a mind in weights](https://deliberus.com/docs/research/the-bitter-lesson-and-why-nobody-has-built-this)
 
 ## What we're not yet sure about
 
