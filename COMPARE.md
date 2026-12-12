@@ -16,7 +16,7 @@ This is a first go from my side, put together with my AI from Derivation's websi
 |---|---|---|
 | What goes in | premises and conclusions, classified and coded | any text or talk, AI finds the claims in it and how they connect |
 | What checks a step | logic and formulas, automatically | narrow AI tasks make suggestions, code checks the form and people can object to all of it. How often the AI tasks get it wrong isn't measured yet |
-| What kind of reasoning | deductive and computational | mostly the everyday kind, where a good reason can still lead you wrong |
+| What kind of reasoning | deductive and computational | mostly the everyday kind, where even good reasons only give you a best guess |
 | What a conclusion gets | it follows or it doesn't, like with a calculator | a best guess of how likely it is, from the reasons for and against, how much each one matters and how similar cases usually turn out |
 | What counts as known | peer-reviewed premises | nothing is set in stone, every claim can be questioned, evidence too |
 | Values | included (cooperation, rights, resources) | included and pretty central, since that's where people often end up disagreeing |

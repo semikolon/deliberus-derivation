@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" role="img" aria-labelledby="t d">
 <title id="t">Derivation and Deliberus as two overlapping circles</title>
-<desc id="d">Only Derivation, which starts from logic: premises and conclusions, classified and coded. Change a premise and the rest updates, like with a calculator. Either a conclusion follows or it doesn't. Premises should be peer-reviewed. A whole team with their own association. What we both want: do for reasoning what Wikipedia did for facts, see why people think what they think and check it, point to an argument instead of repeating it, find where different ways of knowing meet. Here, let our AIs compare and contrast, then see how aligned we are or can become. Only Deliberus, which starts from what people say and write: AI finds the claims and how they connect. A good reason can still lead you wrong, so it's best guesses. Nothing is set in stone, evidence included. Keeps track of who means what by a word. Mostly me and AI so far. Derivation could help with the logic, Deliberus could help when it's only "most" or "usually".</desc>
+<desc id="d">Only Derivation, which starts from logic: premises and conclusions, classified and coded. Change a premise and the rest updates, like with a calculator. Either a conclusion follows or it doesn't. Premises should be peer-reviewed. A whole team with their own association. What we both want: do for reasoning what Wikipedia did for facts, see why people think what they think and check it, point to an argument instead of repeating it, find where different ways of knowing meet. Here, let our AIs compare and contrast, then see how aligned we are or can become. Only Deliberus, which starts from what people say and write: AI finds the claims and how they connect. Even good reasons only give you a best guess. Nothing is set in stone, evidence included. Keeps track of who means what by a word. Mostly me and AI so far. Derivation could help with the logic, Deliberus could help when it's only "most" or "usually".</desc>
 <style>
   svg { --bg:#f7f8fc; --ink:#1e2433; --dim:#566076; --a:#0f8f8a; --b:#7a45d6; --mid:#ffffff; --fa:.17; --fb:.15 }
   @media (prefers-color-scheme: dark) { svg { --bg:#10141d; --ink:#e8ebf3; --dim:#a3adc2; --a:#3fd0c6; --b:#b18bff; --mid:#1c2231; --fa:.17; --fb:.18 } }
@@ -48,7 +48,7 @@
 <text class="name" x="500" y="814" style="fill:var(--b)">Deliberus</text>
 <text class="from" x="500" y="850">starts from what people say and write</text>
 <text x="500" y="900">AI finds the claims and how they connect</text>
-<text x="500" y="938">A good reason can still lead you wrong, so it’s best guesses</text>
+<text x="500" y="938">Even good reasons only give you a best guess</text>
 <text x="500" y="976">Nothing is set in stone, evidence included</text>
 <text x="500" y="1014">Keeps track of who means what by a word</text>
 <text x="500" y="1052">Mostly me and AI so far</text>
