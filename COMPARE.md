@@ -1,33 +1,52 @@
 # The two projects side by side
 
-This is a first go from my side, put together with my AI from Derivation's website and presentation plus the Deliberus docs. Please correct your column and add whatever is missing. I've also seen some newer things from you that I'd like to bring in here, just tell me if that's ok.
+This is my side's take, put together with my AI from everything Derivation has in public plus the Deliberus docs. Please correct whatever we got wrong. I've also seen some newer things from you that I'd like to bring in here, just tell me if that's ok.
 
 ## What we share
 
-- People mostly write down what they concluded and the reasoning behind it gets lost. We both want to keep it, so you can point to it and check it.
-- Wikipedia did this for facts. Nobody has really done it for reasoning yet.
+Most of it, it turns out.
+
+- Map what humanity knows and how we know it. You call it democratizing and systematizing knowledge, I've called it weaving our minds together.
+- Logic at the core and everything built up from premises and conclusions you can look at one by one.
+- When one thing changes, whatever is based on it should update by itself.
+- Wikipedia is the closest thing out there, but it does this for facts and not really for reasoning.
+- There has to be room for very different worldviews, and it's worth finding out where they meet.
+- When people disagree you can get down to the values behind it and talk about those instead.
 - You should be able to point to an argument instead of repeating it. Nobody should have to refute the same thing over and over.
-- There are many ways of knowing things and it's interesting to find out where they meet.
+- People choose how deep they want to go, plain language or all the details.
+- In the end it's about making better decisions together.
 - Neither of us thinks we have a monopoly on this.
 
-## Where we differ, as far as I can tell
+## What sets us apart, as far as I can tell
 
-| | Derivation (from what's public) | Deliberus |
-|---|---|---|
-| What goes in | premises and conclusions, classified and coded | any text or talk, AI finds the claims in it and how they connect |
-| What checks a step | logic and formulas, automatically | narrow AI tasks make suggestions, code checks the form and people can object to all of it. How often the AI tasks get it wrong isn't measured yet |
-| What kind of reasoning | deductive and computational | mostly the everyday kind, where even good reasons only give you a best guess |
-| What a conclusion gets | it follows or it doesn't, like with a calculator | a best guess of how likely it is, from the reasons for and against, how much each one matters and how similar cases usually turn out |
-| What counts as known | peer-reviewed premises | nothing is set in stone, every claim can be questioned, evidence too |
-| Values | included (cooperation, rights, resources) | included and pretty central, since that's where people often end up disagreeing |
-| When a word means different things | I haven't seen it mentioned | keeps track of who means what |
-| Who | a non-profit association with a Discord, working on a proof of concept | mostly me and AI so far, live at deliberus.com since March 2026 |
+Not that much, honestly. I went through your website and presentations again and most of what I first wrote here didn't hold up. These are the ones that are left.
+
+**One map or many.** Deliberus wants one shared map where a claim is weighed the same way for everyone. A worldview is then like a pair of glasses you put on to see the map differently. Derivation says there are different types of knowledge so *"we need multiple systems to account for them"*, each one checked by its own standards, with bridges where they overlap. This one goes the deepest, I think. It's an old fork too, people who build knowledge systems have called it [globalize or localize](http://www.cs.toronto.edu/semanticweb/resource/reference/iswc03bestpapers/iswc03-C-OWL.pdf). Cyc started out with everything in one flat world and had to split it into hundreds of contexts in 1989, and after that it was slow and tricky to decide [where each thing belongs](https://courses.csail.mit.edu/6.803/pdf/lenat2.pdf). So there's a price either way.
+
+**Contradictions.** This is kind of the same choice seen from another angle. With many systems each one can be consistent with itself, and Derivation is open to *"all consistent methods of knowledge - those that don't contradict themselves"*. One shared map has to let the contradictions in, so in Deliberus they're part of it.
+
+**Words.** Derivation wants to *"operationalize, stipulate and in turn derive the words used in an argument, as far as possible"*. Deliberus leaves a word the way people use it and keeps track of who means what.
+
+**What else it's for.** You also want to calculate things, from the moon's orbit and how strong a wall has to be to what society's resources could do. I also want Deliberus to help align people and AI.
+
+**A bet.** My bet is that most disagreement goes away if you dig deep into where it comes from, even when it's about values. Haven't seen you say that, or the opposite. What do you think?
+
+## What looked like a difference but isn't
+
+- **Starting from logic.** I was thinking of Deliberus as interconnected syllogisms already in 2011 or so. And your own background page starts with experience, before it gets to deduction.
+- **True or false against best guesses.** You write about margins of error and how the odds shift when theories change. And Deliberus has some steps that are checked strictly with logic.
+- **Peer review against nothing set in stone.** You say sources should *ideally* be peer-reviewed and that old conclusions need updating as the world changes.
+- **Who writes the arguments.** You want language models to help with that as well.
+
+## Where we are
+
+Derivation is a non-profit association with a team on Discord, working on a proof of concept. Deliberus is mostly me and AI so far, live at deliberus.com since March 2026 with input turned off for now.
 
 ## Where we could help each other
 
 The logic is what I'd like to borrow from Derivation. Deliberus can check a step whose rule has no exceptions, with code and a logic engine, but only in one of its tasks so far and only inside one chain of reasons at a time. Your idea is to work out whole networks of arguments that way.
 
-What Deliberus could bring is everything that isn't that clean. Most real arguments are built on *most* and *usually* and on how much a reason actually matters, and a lot of the work on Deliberus lately has been about exactly that.
+What Deliberus could bring is everything that isn't that clean. Most real arguments are built on *most* and *usually* and on how much a reason actually matters, and a lot of the work on Deliberus lately has been about exactly how to add that up.
 
 Deliberus also gets its claims from what people already write and say. If Derivation needs a formal version of every statement, maybe the candidates could come from there and the author just confirms them?
 

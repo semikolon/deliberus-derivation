@@ -14,9 +14,13 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 - `[K]` When observations change, the arguments that depend on them should update by themselves: *"the formulas generate the validity of arguments automatically, like with a calculator"* (presentation, read 2026-04-01).
 - `[K]` You're open to *"all consistent methods of knowledge - those that do not contradict themselves"*, from any culture (presentation).
 - `[K]` Wikipedia is the closest thing you see out there, better at democratising knowledge than at systematising how the pieces hang together logically (the history page, read 2026-04-01).
-- `[I]` Derivation checks an argument by deduction or calculation, so it either follows or it doesn't. Deliberus mostly weighs, because most real arguments can be good and still turn out wrong. That's from the examples in the presentation (the Moon drifting away, finite-element models, syllogisms) compared to how Deliberus works.
-- `[A]` You want political questions and values in there too. The part about cooperation in the presentation makes me think so, but I haven't seen how you'd write a value down.
-- `[A]` The premises are supposed to be peer-reviewed knowledge that everything else builds on, a kind of floor that Deliberus doesn't have, since every claim there can be questioned. This is the one I think is most likely to be wrong.
+- `[K]` Different types of knowledge need different systems, each checked by its own standards, and Derivation would connect them *"like a backbone that makes different systems work better together"* (Core Theory page, read 2026-12-12).
+- `[K]` Sources should ideally be peer-reviewed, old conclusions get updated when the world changes and where precision is lacking you work with a margin of error (Core Theory page).
+- `[K]` Values and politics are part of it. When a contradiction doesn't get resolved you want to *"break them down to the core, moral perspectives and address them directly"* (Uses page).
+- `[I]` A worldview has to be consistent with itself before Derivation can help it, but two worldviews can contradict each other as much as they like. That's how I read *"all consistent methods of knowledge"*.
+- `[A]` Something that's knowledge in one system doesn't have to count as knowledge in another one, and there's nothing above them that decides. This is the one I'm most curious about.
+
+*(I corrected this list on 2026-12-12. I had written that an argument in Derivation either follows or it doesn't and that peer-reviewed premises are a fixed floor, and your own pages say otherwise.)*
 
 ## Part 2: What I'd like to ask you
 
@@ -31,14 +35,19 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 4. In Deliberus those are two different things. If *birds fly* and this one doesn't, we want to know why. If *a third of red-sky mornings bring rain* and this one didn't, there's nothing to explain. (We call the first kind normic and the second statistical.) Do you have something like that?
 5. Who writes the formal version of a sentence? The person, an organisation, a fixed parser, an AI? And what happens to a sentence nobody can formalise?
 
+**One map or many**
+6. If two systems of knowledge say opposite things about the same question, what do you see when you look it up in Derivation?
+7. Who decides where one system ends and another begins?
+
 **Values and disagreement**
-6. How do you write down a value (*X is good*, *we should do Y*) and how do you weigh two of them against each other?
-7. When two groups mean different things by the same word (*fair*, *freedom*), how do you find out and what happens then?
-8. What would it look like when Derivation *works*? What's the first thing you'd want to see?
+8. How do you write down a value (*X is good*, *we should do Y*) and how do you weigh two of them against each other?
+9. When two groups mean different things by the same word (*fair*, *freedom*), how do you find out and what happens then?
+10. My bet is that most disagreement goes away if you dig deep into where it comes from, even when it's about values. Do you think so too? Or is it enough that different worldviews can live side by side and meet where they meet?
+11. What would it look like when Derivation *works*? What's the first thing you'd want to see?
 
 **Working together**
-9. Could another system use your logic engine, as a library or a service? Deliberus only checks a strict step (one whose rule has no exceptions) in one of its tasks so far, so yours would be the first one I'd try.
-10. Would it help to have a shared format for sending arguments back and forth, or is that overkill for now?
+12. Could another system use your logic engine, as a library or a service? Deliberus only checks a strict step (one whose rule has no exceptions) in one of its tasks so far, so yours would be the first one I'd try.
+13. Would it help to have a shared format for sending arguments back and forth, or is that overkill for now?
 
 ## Part 3: What you think you know about Deliberus
 
