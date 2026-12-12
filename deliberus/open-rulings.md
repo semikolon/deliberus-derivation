@@ -619,5 +619,5 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 
 - **BP1** What exactly every reader of the graph has in common when their worldviews and standards differ.
 - **BP2** What the strength calculus does when two reasons for or against one claim rest on a claim they have in common.
-- **BP3** Whether a claim made likelier by its cause should in turn make likelier what it is a sign of.
+- **BP3** What happens at a link that reads a sign when the graph already records something else that causes the sign.
 - **BP4** What stands beside a claim's strength to say how much of the question has been shown at all.

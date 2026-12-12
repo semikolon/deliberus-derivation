@@ -16,9 +16,8 @@ readings.py. The logics that join many frameworks are another session's
    worldviews*.
 2. **It comes with a test for our arithmetic, and half of it passes.** *The weakest premise, the best argument* can be passed from claim to
    claim as a strength alone and is always right. Probability cannot: on 2,000 random maps it went wrong on 1,256, by up to 0.49.
-3. **The strengths every page shows break a constraint our backward reading was built to keep**: a claim raised by its cause passes that on as if
-   it were a sign. Told of an earthquake, they make the burglary likelier. The ruling that a generalization says which it is (AU15, worded causal or
-   evidential) is what a cure needs.
+3. **What looks like a fault in the arithmetic is mostly a claim nobody wrote.** Of three cases, two are put right by writing what is missing, and only
+   the third needs arithmetic (§ 3). His question found this: *"The burglary example, is it just a failure of imagination?"*
 4. **Logic and probability are the two ends of one scale**, with *how much has been shown for it, how much against, and how much nobody has
    shown* in the middle. That middle needs no prior, which is what our map lacks on 1,011 of its 1,014 counted reasons.
 
@@ -76,7 +75,7 @@ also what makes it proof against padding, so two reasons the rule was chosen for
 all: say one belief twice in other words and the label stays as it was, while the sum goes from 0.80 to 0.94. So adding is only ever as
 good as the reading that says the two are independent, and that reading is made on the two sentences, not on what lies beneath them. In the live
 arithmetic, with every link fully relevant and the three reports read as telling different stories, an interview at 0.90 gives *thousands dead*
-0.999 (`tests/test_combination_models.py`, where this and § 3's case stand as expected failures until something cures them).
+0.999 (`tests/test_combination_models.py`, an expected failure until something cures it).
 
 **How often this bites.** Of 1,171 pairs of reasons for or against one claim on the live graph, 34 share a claim somewhere beneath them, in 17
 claims; in nine pairs the shared claim stands under a reason for and a reason against. No number is wrong by this today, since no two reasons
@@ -93,21 +92,42 @@ claim true and once with it false, and weigh the two by how likely it is. The se
 holds a claim. It takes for granted that the two reasons are independent once the shared claim is settled, which nothing records, so the result says so beside it. It also has no price for an attacker: a trivial claim slipped in under both of somebody's reasons moves neither, so it changes nothing,
 where a rule of *shared root, so count only one* would let anybody stop an opponent's reasons from adding.
 
-## 3. A cause is not a sign
+## 3. A failure of imagination, or of arithmetic?
 
-The alarm is a sign of a burglary. An earthquake is a cause of the alarm. With both links in the graph and *there was an earthquake* granted:
+The alarm is a sign of a burglary, and an earthquake is another cause of the alarm. With both links in the graph and an earthquake granted, the burglary
+rises. This note first called that a fault in the arithmetic and proposed stopping a cause's gain at a sign. He asked whether it is *"just a failure of
+imagination"*. Worked out exactly (a burglary 1 night in 100, an earthquake 2 in 100):
 
-| | before | after |
-|---|---|---|
-| the alarm sounded | 0.50 | 0.75 |
-| there was a burglary | 0.50 | **0.63** (0.99 where both links are fully relevant) |
+| The burglary, given | the world | the map as drawn | gain stopped (the first proposal) | the objection written |
+|---|---|---|---|---|
+| an earthquake, no alarm heard | 0.01 | 0.18 | 0.01 | 0.02 |
+| the alarm | 0.58 | 0.58 | 0.58 | 0.58 |
+| the alarm and an earthquake | **0.03** | 0.58 | **0.58** | 0.04 |
 
-The second line is wrong: an earthquake says nothing about burglars, and once the alarm is known to have sounded it speaks against one. Pearl's rule:
-what a claim gains from its cause is not passed on to what the claim is a sign of. [reading-backward.md](https://deliberus.com/docs/research/reading-backward) § 3c names this constraint,
-and the backward reading is computed so that it holds. The forward strengths were not checked against it, and they are what every page shows.
+He was right, and the first proposal is withdrawn: it cured the case nobody minds and left the one that matters. What the map lacks is an objection, *the
+earthquake may have set it off*, at the link from the alarm to the burglary. Every reading of a sign carries an unsaid *and nothing else caused it*, and that
+is where the objection lands; relevance is already ruled to be argued there (Q33), and Q42 already puts *it was not dew* there for the lawn.
 
-Until AU15 was ruled nothing in the graph said which way a link runs. It puts that in the generalization's own words (*brings about*, *is evidence
-of*). How many chains on the live graph run cause and then sign is not counted: it waits on that reading.
+**The three cases side by side**
+
+| | Two causes, one sign | One cause, several signs | One ground, two reasons that each say more |
+|---|---|---|---|
+| Case | burglary or earthquake → the alarm | one interview → radio, television, paper | *Swedish authorities already use advanced AI systems* → two separate reasons for an institute |
+| What is missing | an objection at the link | the cause in its place, between the signs and the conclusion | nothing |
+| The question that finds it | *what else could have caused this?* | *where did they all get it from?* | none: the map is complete |
+| What puts it right | writing it (Q33, Q42, BC9: rival explanations share one question) | drawing it so (Q42, AM19) | arithmetic |
+
+What they share: a strength arrives without saying where it came from. The first two are each other's mirror image. The second and the third are the two ends of
+one scale, how much of each reason comes from what they share. With the shared claim at 0.7, adding the two as if they were separate is off by 0.13 when
+all of it does, by 0.05 when most does and by 0.01 when some does.
+
+**A real sign with another cause.** Schneider and Turner, in the graph's map of the machine-consciousness debate: if an AI system has been trained on
+material describing consciousness, the evidence that it is conscious *"is much weaker"*. Talk of feelings is the alarm, consciousness the burglary, the training
+text the earthquake. *They would say that anyway* is the same objection about a person with something to gain.
+
+**What is left for code** is to notice. The earthquake was on the map already, under the alarm, and nobody asked what it means one link further up. Once a
+generalization says whether it is causal or evidential (AU15), code can find every sign with another recorded cause and put the question at the link. Where the
+other cause is on no map, somebody has to think of it, and a sign whose rivals nobody has looked for can at least say so (BC9: no rival proposed is a gap in coverage).
 
 ## 4. Between logic and probability
 
@@ -138,15 +158,17 @@ From its public pages only.
 
 ## 6. What to try
 
-1. **Guard the sum.** Before two reasons add, code looks for a claim beneath both. Where they are signs of it, it goes between (Q42); else code works the conclusion out with it held true and false: 0.90 in the case
+1. **Guard the sum.** Code looks for a claim beneath two reasons before any model reads them: ruled on 24 October (AX2, code reads the graph before a model
+   reads a pair), which this note first missed, and unbuilt. Where they are signs of it, it goes between (Q42). Else AX2 counts the pair as partly one story, at
+   a fixed overlap; what this note adds is that the size can be worked out instead: code works the conclusion out with it held true and false: 0.90 in the case
    of the three reports. No model; 34 pairs today. Owed before the independence sweep runs over the live graph.
 2. **The label on a page**: *what you would have to believe*, for one conclusion whose arguments are recorded whole. The conclusion three camps reach by three roads
    is the one to show first.
 3. **With Derivation**: one small argument as a map of premises needed together, read three ways: strictly by Derivation, by weakest link, and as a degree
    of support. It needs no shared format beyond the list in § 1.
 
-Proposed in the ledger as Arc BP, all open: BP1 (the derivation is shared, its readings are many), BP2 (a shared claim is settled before reasons add), BP3 (a cause's
-gain stops at a sign), BP4 (shown for, shown against, and not shown).
+Proposed in the ledger as Arc BP, all open: BP1 (the derivation is shared, its readings are many), BP2 (a shared claim is settled before reasons add), BP3 (a sign's
+other causes are asked about), BP4 (shown for, shown against, and not shown).
 
 ## Cross-references
 

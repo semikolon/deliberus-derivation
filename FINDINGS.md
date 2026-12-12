@@ -58,3 +58,9 @@ reach 99.9 % when it should stay at 90. And if an earthquake sets off the alarm,
 earthquake says nothing about burglars. Both come from passing one value per statement along the chain and forgetting what lies beneath it.
 **So, for Derivation:** your Core Theory page speaks of a margin of error. If each statement carries one, how does it travel to the conclusion, and
 what happens when two premises rest on the same source?
+
+**2026-12-12 · Deliberus side · correction of the burglar example above, [K] from working it out exactly.** The arithmetic was not what failed. The map lacked
+an objection: *the earthquake may have set it off*, written at the link from the alarm to the burglary. With it there, the same arithmetic gives 4 % where
+the exact answer is 3; without it, 58 %. Fredrik asked whether the example was *"just a failure of imagination"*, and it was. The example of three outlets and one interview
+is of the same kind: draw the interview between the outlets and the conclusion and it counts once. What is left for arithmetic is a premise that two
+different arguments share, each with support of its own. The question about margins of error stands. `deliberus/research/one-derivation-many-readings.md` § 3.
