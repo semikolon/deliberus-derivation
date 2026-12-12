@@ -487,6 +487,76 @@ so the blessed seven-key set needs no new key. Rejected: a key of its own for an
 blessed set for a case `overlaps` already holds once the respect is written. ⚠ Withdrawn the same evening: `overlaps` relates what two claims say, and an analogy relates two
 cases through a shared pattern (ruling S6), so an analogy is recorded beside the key, not under it ([overlaps-and-analogy.md](https://deliberus.com/docs/research/overlaps-and-analogy)).
 
+## 10. DeepA2 and its successors, field by field (2026-12-12)
+
+His word, on DeepA2 being worth reading before the slots are fixed: *"ok look into it"*. Read: the paper whole (Betz
+and Richardson, arXiv:2110.01509), its data structure and metrics, and in the successor, Argunauts, the checks
+(`argdown-feedback`) and the design notes up to December 2026 (`argunauts-starter`, RFCs 0005, 0007, 0019 and the first
+part of 0017). Every proposal here is unruled and not a ledger row.
+
+**The same design, reached separately.** A text's argument written out as numbered sentences, the model kept to words
+where words are enough, a solver for the part that has a form, and the same two tests of a strict step: the end
+follows, and no premise is idle.
+
+| What is recorded | DeepA2, Argunauts | Our slots today |
+|---|---|---|
+| the premises, the conclusion, the steps between | yes | yes: rule, term, case, conclusion |
+| who writes the logic | the model writes the formulas | code builds them from the slots, so a mistranslation cannot happen (AM16, *slots compile to the engines*, open; built for strict chains) |
+| how the rule holds | strict only | strict, normic, statistical, induction |
+| **whether the author said this sentence** | `explicit` on every premise | half: `stated_by` says *the first claim* or *new*, never whether the author's text says it |
+| **where the author said it** | the words themselves and their position, checked against the text | nothing under a link |
+| one step checked alone, and the whole | both | both |
+| an idle premise | refused | refused (strict chains) |
+| **premises that contradict each other** | refused | not checked: from a contradiction everything follows, so a strict chain with one would pass |
+| **answers that cannot all be true together** | checked over the whole map | not checked |
+
+**1. The author's own words for a sentence under a link.** Passage: *The bakery failed its inspection, and any place
+that fails loses its licence until it is inspected again.* The rule *a business that fails a hygiene inspection loses its
+licence* is the author's. Cut the second half and the same rule is ours, put in their mouth. Today both read `new`. The
+field: the author's words for the rule or the new premise, copied, or empty. Code checks that they stand in the passage
+(`deliberus/quote_tiers.py` already grades that) and marks the sentence *stated* or *reconstructed*; the model asserts
+neither. It fits AM21 (*a microtask writes nothing twice*, ruled), since only the model can find the words and only code
+can vouch for them, and it gives AX3 (*a reported belief is written down to its basis*) its mark *reconstructed* from a
+check instead of a say-so. It needs the passage in the prompt, which AM9 (*the keeper reads a pair in its game*) asks for.
+
+**2. Which answers cannot all be right together: built here, read only, no model call.** The successor gives each
+statement one true-or-false letter, adds what each link says about truth, and asks a solver whether all can hold
+(RFC 0005 § 5.5). No formula is needed, only knowing which statement is which. The keeper's keys say as much: *same*, two
+claims stand or fall together; *contains*, the whole says its parts; *opposes*, not both. Tried on the record
+(`one-inference-per-link/joint_check.py`, which first proves on made-up answers that it fires): 1,299 pairs with an
+answer, 8,116 live part-of links, **29 claims where a clash could have shown, and 1 that did**. Five records lead to it, all
+from the machine-consciousness map, four of them the keeper's answers of 6 and 7 October:
+
+1. *The J-lens is an imperfect method …* has as a part *the J-lens can only identify concepts that correspond to a single token*;
+2. the same claim has as a part *the researchers do not know what decides which concepts enter the J-space*, which **contains** *Seth reports that the team found signatures of a mental workspace*;
+3. Seth's report **contains** *in the medication-dose example, representations linked to WARNING and dangerous become active*;
+4. that example **contains** *the mental workspace contained a variety of words and phrases*;
+5. *a variety of words and phrases* **opposes** *only concepts of a single token*.
+
+So one claim would say two things that exclude each other. The third record is the wrong one, and the keeper's own reason
+shows how: it calls the example *a supporting instance* of the broader claim, and *contains* means that the one says
+everything the other says. Seth's report says nothing about a medication dose. Read alone, the answer looked sound; nothing
+but the other four could show it. No chain of *same* is longer than two claims yet, so the
+half of the check that tests sameness has had nothing to test: a limit of today, which ends as more pairs are read.
+Proposed: run it as a standing check in code after the keeper and the splitter; a clash queues the pairs on its path to be
+read again, and the check itself changes nothing.
+
+**3. Premises that exclude each other, inside one strict chain.** The same check over the chain's own sentences, once
+its premises have keys between them. Not worth building before a strict chain with three or more premises exists.
+
+**What their figures say about which checks matter.** A valid reconstruction is easy to get: 72 to 73% by any one
+route, and all of them when the best of 16 routes is taken. So passing the logic never shows that the added premise is the right one,
+and the December 2026 instructions say it outright: *"There is no machine validator here."* They judge a premise twice,
+by its fit to the text and by its fit to what is known. Ours divide the same way: the first is addition 1, the second is
+the claim argued in the graph. It is also why the form check here was never offered as a reading of the link (AD7).
+
+**What they tried and dropped, which bears on shared templates.** One vocabulary shared by all arguments was
+weighed and rejected, and so was a joint check over formulas, because it would need that vocabulary: each argument keeps
+its own words, and arguments meet only where they share a statement (RFC 0005 § 4, decisions 1 and 9; RFC 0019 later let
+one argument borrow another's declared words for a single check). For us the meeting place is the
+claim, whose identity the keeper already reads, so the joint check comes before any register of templates
+([controlled-english-and-logic-the-landscape.md](https://deliberus.com/docs/research/controlled-english-and-logic-the-landscape) § 6).
+
 ## From the Topic Index
 
 *The `CLAUDE.md` Topic Index entry that pointed here, word for word as it stood on 2026-11-15, before the index was trimmed to the warnings only it carries. The index keeps a short entry; the full text lives here.*

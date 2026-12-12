@@ -28,7 +28,7 @@ derivation/        Derivation's side, written by John and his AI
 scripts/           keeps the deliberus/ folder up to date
 ```
 
-If Deliberus is new to you, the [illustrated overview](https://deliberus.com/in-pictures/) is probably the easiest way in. It's drawn for people though, so point your AI to the `deliberus/` folder instead.
+If Deliberus is new to you, the [illustrated overview](https://deliberus.com/in-pictures/) is probably the easiest way in. It's drawn for people, but your AI can read it too.
 
 ## Ground rules
 
