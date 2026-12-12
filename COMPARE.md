@@ -33,6 +33,8 @@ It's an old fork, people who build knowledge systems have called it [globalize o
 
 **AI.** I also want Deliberus to help align people and AI. Haven't seen that in your texts, but maybe you've been thinking about it too?
 
+**So how aligned are we?** I've thought since April that we value largely the same things, just like most humans do. How aligned the projects are or can become isn't really a matter of opinion though. It's something we'll find out by exploring it together, let it carry or break. Running the same text through both is probably the best way to start.
+
 ## What looked like a difference but isn't
 
 - **One map or many.** I think we both need both, see above.

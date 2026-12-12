@@ -44,11 +44,13 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 9. When two groups mean different things by the same word (*fair*, *freedom*), how do you find out and what happens then?
 10. My bet is that most disagreement goes away if you dig deep into where it comes from, even when it's about values. Do you think so too? Or is it enough that different worldviews can live side by side and meet where they meet?
 11. What would it look like when Derivation *works*? What's the first thing you'd want to see?
+12. When two people disagree, is the point to find out who's right, or to understand why each of them thinks like they do and what they might be right about that the other one missed? For me it's both.
+13. If you keep asking *why* about a premise, do you ever get to something that can't be taken apart any further? My take is that there are no copout axioms, only things nobody has taken apart yet.
 
 **Working together**
-12. Could another system use your logic engine, as a library or a service? Deliberus only checks a strict step (one whose rule has no exceptions) in one of its tasks so far, so yours would be the first one I'd try.
-13. Would it help to have a shared format for sending arguments back and forth, or is that overkill for now?
-14. When Derivation calculates something, like how fast the moon is moving away, where does that happen? In formulas inside Derivation, or in a program somebody builds from the arguments? One idea I have for Deliberus is to let an AI write the software from the claims that have held up, so it can be built again when they change.
+14. Could another system use your logic engine, as a library or a service? Deliberus only checks a strict step (one whose rule has no exceptions) in one of its tasks so far, so yours would be the first one I'd try.
+15. Would it help to have a shared format for sending arguments back and forth, or is that overkill for now?
+16. When Derivation calculates something, like how fast the moon is moving away, where does that happen? In formulas inside Derivation, or in a program somebody builds from the arguments? One idea I have for Deliberus is to let an AI write the software from the claims that have held up, so it can be built again when they change.
 
 ## Part 3: What you think you know about Deliberus
 
