@@ -40,3 +40,7 @@ Derivation's multiple epistemologies, and it is a possible middle way between on
 in our diagram turned out to be shared: both want to calculate and simulate things, both want to pin down what words
 mean, and both want to look at a question through different worldviews. What is left is mostly where each project starts:
 from the different ways of knowing and then bridges between them, or from one shared map and then different glasses.
+
+**2026-12-12 · Deliberus side · third correction, [K] from both projects' own texts and from Fredrik.** Sorting by field
+is shared as well, and the two projects don't start from opposite ends. One shared map and many worldviews should keep
+shaping each other, in both. What is left is a difference in how we lean.

@@ -35,7 +35,7 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 4. In Deliberus those are two different things. If *birds fly* and this one doesn't, we want to know why. If *a third of red-sky mornings bring rain* and this one didn't, there's nothing to explain. (We call the first kind normic and the second statistical.) Do you have something like that?
 5. Who writes the formal version of a sentence? The person, an organisation, a fixed parser, an AI? And what happens to a sentence nobody can formalise?
 
-**Where to start: one map or many**
+**One shared map and many worldviews**
 6. If two systems of knowledge say opposite things about the same question, what do you see when you look it up in Derivation?
 7. Who decides where one system ends and another begins?
 

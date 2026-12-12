@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1190" role="img" aria-labelledby="t d">
 <title id="t">Derivation and Deliberus as two circles that mostly overlap</title>
-<desc id="d">What we both want, by far the biggest part: Map what humanity knows and how we know it. Logic at the core. Change one thing and what's based on it updates. Look at things through very different worldviews. Pin down what the words actually mean. Find out where we really disagree, down to the values. Point to an argument instead of repeating it. Calculate and simulate things, not only argue. Help people decide things together. Here: let our AIs compare and contrast, then see how aligned we are or can become. Where I think Derivation leans a bit more: Start from each way of knowing, then build bridges between them. Sort knowledge into its different fields. Where Deliberus leans a bit more: Start from one shared map, then try on different glasses. Bet that most disagreement goes away when you dig deep. Let the categories grow out of what people say. Help align people and AI too.</desc>
+<desc id="d">What we both want, by far the biggest part: Map what humanity knows and how we know it. Logic at the core. Change one thing and what's based on it updates. Let one shared map and many worldviews keep shaping each other. Pin down what the words actually mean. Find out where we really disagree, down to the values. Point to an argument instead of repeating it. Calculate and simulate things, not only argue. Browse it by field or by question. Help people decide things together. Here: let our AIs compare and contrast, then see how aligned we are or can become. Where I think Derivation leans a bit more: Let each worldview be there on its own terms. John, what am I missing here? Where Deliberus leans a bit more: Weave together what we can learn from all of them. Bet that most disagreement goes away when you dig deep. Help align people and AI too.</desc>
 <style>
   svg { --bg:#f7f8fc; --ink:#1e2433; --dim:#566076; --a:#0f8f8a; --b:#7a45d6; --mid:#ffffff; --fa:.17; --fb:.15 }
   @media (prefers-color-scheme: dark) { svg { --bg:#10141d; --ink:#e8ebf3; --dim:#a3adc2; --a:#3fd0c6; --b:#b18bff; --mid:#1c2231; --fa:.17; --fb:.18 } }
@@ -22,26 +22,26 @@
 <use href="#A" fill="none" stroke="var(--a)" stroke-width="4"/>
 <use href="#B" fill="none" stroke="var(--b)" stroke-width="4"/>
 
-<text class="name" x="500" y="104" style="fill:var(--a)">Derivation</text>
-<text class="only" x="500" y="140">where I think they lean a bit more</text>
-<text x="500" y="198">Start from each way of knowing, then build bridges between them</text>
-<text x="500" y="236">Sort knowledge into its different fields</text>
-<text class="both" x="500" y="392">What we both want</text>
-<text x="500" y="441">Map what humanity knows and how we know it</text>
-<text x="500" y="477">Logic at the core</text>
-<text x="500" y="513">Change one thing and what’s based on it updates</text>
-<text x="500" y="549">Look at things through very different worldviews</text>
-<text x="500" y="585">Pin down what the words actually mean</text>
-<text x="500" y="621">Find out where we really disagree, down to the values</text>
-<text x="500" y="657">Point to an argument instead of repeating it</text>
-<text x="500" y="693">Calculate and simulate things, not only argue</text>
-<text x="500" y="729">Help people decide things together</text>
-<text class="repo" x="500" y="779">Here: let our AIs compare and contrast, then</text>
-<text class="repo" x="500" y="811">see how aligned we are or can become</text>
-<text class="name" x="500" y="960" style="fill:var(--b)">Deliberus</text>
-<text class="only" x="500" y="992">where we lean a bit more</text>
-<text x="500" y="1033">Start from one shared map, then try on different glasses</text>
-<text x="500" y="1066">Bet that most disagreement goes away when you dig deep</text>
-<text x="500" y="1098">Let the categories grow out of what people say</text>
-<text x="500" y="1130">Help align people and AI too</text>
+<text class="name" x="500" y="108" style="fill:var(--a)">Derivation</text>
+<text class="only" x="500" y="145">where I think they lean a bit more</text>
+<text x="500" y="196">Let each worldview be there on its own terms</text>
+<text class="only" x="500" y="238">John, what am I missing here?</text>
+<text class="both" x="500" y="384">What we both want</text>
+<text x="500" y="430">Map what humanity knows and how we know it</text>
+<text x="500" y="464">Logic at the core</text>
+<text x="500" y="498">Change one thing and what’s based on it updates</text>
+<text x="500" y="532">Let one shared map and many worldviews keep shaping each other</text>
+<text x="500" y="566">Pin down what the words actually mean</text>
+<text x="500" y="600">Find out where we really disagree, down to the values</text>
+<text x="500" y="634">Point to an argument instead of repeating it</text>
+<text x="500" y="668">Calculate and simulate things, not only argue</text>
+<text x="500" y="702">Browse it by field or by question</text>
+<text x="500" y="736">Help people decide things together</text>
+<text class="repo" x="500" y="786">Here: let our AIs compare and contrast, then</text>
+<text class="repo" x="500" y="818">see how aligned we are or can become</text>
+<text class="name" x="500" y="950" style="fill:var(--b)">Deliberus</text>
+<text class="only" x="500" y="984">where we lean a bit more</text>
+<text x="500" y="1023">Weave together what we can learn from all of them</text>
+<text x="500" y="1057">Bet that most disagreement goes away when you dig deep</text>
+<text x="500" y="1093">Help align people and AI too</text>
 </svg>

@@ -21,13 +21,13 @@ Most of it, it turns out.
 
 ## Where we lean a bit differently, as far as I can tell
 
-Not that much. I've gone through your website and presentations a couple of times now and nearly everything I first wrote here turned out to be something we share. What's left is kind of more about where each of us starts than what we want.
+Not that much. I've gone through your website and presentations a couple of times now and nearly everything I first wrote here turned out to be something we share.
 
-**Where we start.** I think both of us want to take every worldview seriously and also learn something from all of them together, we just come at it from opposite ends. Derivation starts from the different ways of knowing. There are different types of knowledge so *"we need multiple systems to account for them"*, each one checked by its own standards, and then you look for common ground that can bridge them. Deliberus starts from one shared map where a claim gets the same best guess for everyone. Then you put on somebody else's glasses, their meaning of a word or what they think matters the most, and see what the map says from there. Two pairs side by side should show the few things you really part ways on. (The glasses aren't built yet by the way.)
+**One shared map and many worldviews.** Derivation says there are different types of knowledge so *"we need multiple systems to account for them"*, each one checked by its own standards, and then you look for common ground that can bridge them. Deliberus has one map where a claim gets the same best guess for everyone, and then you can put on somebody else's glasses, their meaning of a word or what they think matters the most, and see what it looks like from there. (The glasses aren't built yet by the way.)
 
-It's an old fork, people who build knowledge systems have called it [globalize or localize](http://www.cs.toronto.edu/semanticweb/resource/reference/iswc03bestpapers/iswc03-C-OWL.pdf) and the people behind that paper wanted both. Cyc started out with everything in one flat world and had to split it into hundreds of contexts in 1989, and after that it was slow and tricky to decide [where each thing belongs](https://courses.csail.mit.edu/6.803/pdf/lenat2.pdf). So there's a price either way I guess.
+I first wrote that we start from opposite ends. But I don't think it's like that. It should be a constant interplay between the two, on every level, kind of like a conversation where two minds and hearts get woven together in real time, just with more to go on than speech, which is a pretty thin channel. So both of us need both. If there's a difference it's in how we lean. I get the feeling Derivation cares a bit more about each worldview being there on its own terms, and I care a bit more about weaving together what we can learn from all of them. Is that fair?
 
-**How things get sorted.** You want to organize arguments by field and by epistemology, with something like the Dewey system for inspiration. I'm a bit wary of deciding the categories in advance since they tend to carry a worldview of their own, so in Deliberus they're supposed to grow out of what people say and how they use the words.
+People who build knowledge systems have called the two sides [globalize or localize](http://www.cs.toronto.edu/semanticweb/resource/reference/iswc03bestpapers/iswc03-C-OWL.pdf) and the people behind that paper wanted both as well. Cyc started out with everything in one flat world and had to split it into hundreds of contexts in 1989, and after that it was slow and tricky to decide [where each thing belongs](https://courses.csail.mit.edu/6.803/pdf/lenat2.pdf).
 
 **A bet.** My bet is that most disagreement goes away if you dig deep into where it comes from, even when it's about values. Haven't seen you say that, or the opposite. What do you think?
 
@@ -38,6 +38,7 @@ It's an old fork, people who build knowledge systems have called it [globalize o
 ## What looked like a difference but isn't
 
 - **One map or many.** I think we both need both, see above.
+- **Sorting things by field.** You have the Dewey system as inspiration. I want to be able to zoom out and see the topics too, or filter out only the economic arguments for example. An AI can probably do most of the sorting.
 - **Contradictions.** You say a way of knowing can't contradict itself if Derivation is going to help it. But both of us want to show where different views contradict each other and why.
 - **Words.** I had that as your thing, but I've been sketching on ways to keep track of what people mean by a word since 2013.
 - **Calculating things.** That one too. You have worked examples on your website, on my side it's mostly ideas so far.
