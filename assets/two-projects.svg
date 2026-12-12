@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" role="img" aria-labelledby="t d">
+<title id="t">Derivation and Deliberus as two overlapping circles</title>
+<desc id="d">Only Derivation: it starts from logic. Premises and conclusions are classified and coded; change a premise and the rest updates, like with a calculator; a conclusion follows or it does not; premises should be peer-reviewed; it is an association of several people. Both: keep the reasoning and not only the conclusions; Wikipedia did it for facts and nobody has for reasoning; point at an argument instead of repeating it; let different ways of knowing meet. In the middle, this repo: compare honestly, then reason about the differences; merging is not the aim. Only Deliberus: it starts from what people already say. AI proposes the structure of any text or talk; good reasons can still fail, so belief comes in degrees; nothing is fixed, evidence can be attacked too; the several meanings of one word are each kept track of; it is one person with AI. Derivation could lend arguments worked out in logic; Deliberus could lend a way to weigh "most" and "usually".</desc>
+<style>
+  svg { --bg:#f7f8fc; --ink:#1e2433; --dim:#566076; --a:#0f8f8a; --b:#7a45d6; --mid:#ffffff; --fa:.17; --fb:.15 }
+  @media (prefers-color-scheme: dark) { svg { --bg:#10141d; --ink:#e8ebf3; --dim:#a3adc2; --a:#3fd0c6; --b:#b18bff; --mid:#1c2231; --fa:.17; --fb:.18 } }
+  text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; fill:var(--ink); text-anchor:middle; font-size:25px }
+  .name { font-size:50px; font-weight:800 }
+  .from { font-size:26px; fill:var(--dim); font-style:italic }
+  .both { font-size:34px; font-weight:800 }
+  .repo { font-size:25px; font-weight:700 }
+  .pill { font-size:22px; font-weight:650 }
+</style>
+<defs>
+  <ellipse id="A" cx="500" cy="369" rx="490" ry="360"/>
+  <ellipse id="B" cx="500" cy="741" rx="490" ry="360"/>
+  <clipPath id="inA"><use href="#A"/></clipPath>
+</defs>
+<rect width="1000" height="1110" rx="26" fill="var(--bg)"/>
+<use href="#A" fill="var(--a)" fill-opacity="var(--fa)"/>
+<use href="#B" fill="var(--b)" fill-opacity="var(--fb)"/>
+<g clip-path="url(#inA)"><use href="#B" fill="var(--mid)"/></g>
+<use href="#A" fill="none" stroke="var(--a)" stroke-width="4"/>
+<use href="#B" fill="none" stroke="var(--b)" stroke-width="4"/>
+
+<text class="name" x="500" y="92" style="fill:var(--a)">Derivation</text>
+<text class="from" x="500" y="130">starts from logic</text>
+<text x="500" y="184">Premises and conclusions, classified and coded</text>
+<text x="500" y="222">Change a premise and the rest updates, “like with a calculator”</text>
+<text x="500" y="260">A conclusion follows, or it doesn’t</text>
+<text x="500" y="298">Premises should be peer-reviewed</text>
+<text x="500" y="336">An association of several people</text>
+
+<rect x="258" y="361" width="484" height="42" rx="21" fill="var(--bg)" stroke="var(--a)" stroke-width="2.5"/>
+<text class="pill" x="500" y="389">↓ could lend: arguments worked out in logic</text>
+
+<text class="both" x="500" y="446">Both</text>
+<text x="500" y="487">Keep the reasoning, not only the conclusions</text>
+<text x="500" y="523">Wikipedia did it for facts; nobody has for reasoning</text>
+<text x="500" y="559">Point at an argument instead of repeating it</text>
+<text x="500" y="595">Let different ways of knowing meet</text>
+<text class="repo" x="500" y="637">This repo: compare honestly, then reason about</text>
+<text class="repo" x="500" y="668">the differences. Merging is not the aim.</text>
+
+<rect x="222" y="708" width="556" height="42" rx="21" fill="var(--bg)" stroke="var(--b)" stroke-width="2.5"/>
+<text class="pill" x="500" y="736">↑ could lend: a way to weigh “most” and “usually”</text>
+
+<text class="name" x="500" y="814" style="fill:var(--b)">Deliberus</text>
+<text class="from" x="500" y="850">starts from what people already say</text>
+<text x="500" y="900">Any text or talk; AI proposes the structure</text>
+<text x="500" y="938">Good reasons can still fail, so belief comes in degrees</text>
+<text x="500" y="976">Nothing is fixed: evidence can be attacked too</text>
+<text x="500" y="1014">One word, several meanings, each kept track of</text>
+<text x="500" y="1052">One person with AI</text>
+</svg>

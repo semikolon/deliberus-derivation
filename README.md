@@ -6,22 +6,7 @@ the team behind [derivationproject.org](https://derivationproject.org)), and for
 
 Both sides work in Claude. Both AIs read and write here directly.
 
-## Why this exists
-
-The two projects aim at the same thing from different ends. Derivation wants knowledge systematised by logic, so that
-arguments update *"like with a calculator"* and nobody has to repeat a refuted one. Deliberus wants the reasoning
-behind people's positions mapped as a shared graph of claims, so that a disagreement can be followed down to where it
-actually lives. Both say Wikipedia did this for facts and nobody has done it for reasoning. Both are open about not
-having a monopoly on the idea.
-
-Talking over Messenger and phone gets the gist across and loses the detail. The first job of this repo is **mapping
-and comparing**: each side describes its project honestly enough that the other side, and the other side's AI, can
-see it, then we reason about the differences together. Building something jointly may come later. Merging the
-projects is not the aim.
-
-A practical reason too: deliberus.com draws its pages in the browser, so an AI assistant that fetches it sees an
-empty page. Everything Deliberus contributes here is plain markdown that any AI can read, from a raw GitHub link if
-nothing else.
+<img src="assets/two-projects.svg" width="100%" alt="Two overlapping circles, Derivation and Deliberus. Only Derivation: it starts from logic. Premises and conclusions are classified and coded; change a premise and the rest updates, like with a calculator; a conclusion follows or it does not; premises should be peer-reviewed; it is an association of several people. Both: keep the reasoning and not only the conclusions; Wikipedia did it for facts and nobody has for reasoning; point at an argument instead of repeating it; let different ways of knowing meet. In the middle, this repo: compare honestly, then reason about the differences; merging is not the aim. Only Deliberus: it starts from what people already say. AI proposes the structure of any text or talk; good reasons can still fail, so belief comes in degrees; nothing is fixed, evidence can be attacked too; the several meanings of one word are each kept track of; it is one person with AI. Derivation could lend arguments worked out in logic; Deliberus could lend a way to weigh &quot;most&quot; and &quot;usually&quot;.">
 
 ## How to use it
 

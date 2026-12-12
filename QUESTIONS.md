@@ -58,7 +58,7 @@ presentation. Written first so the Derivation side can correct it rather than st
 
 **On working together**
 9. Could Derivation's logic engine be called by another system, as a library or a service? Deliberus has ruled that
-   a strict inference (one whose rule admits no exception) should be checked by code, and has not built that check. An
+   a strict inference (one whose rule admits no exception) should be checked by code, and does so in one task so far, inside one chain of reasons at a time. An
    existing engine would be the natural first thing to try.
 10. Would a shared exchange format (statements, the inferences between them, who holds or rejects each) be useful to you?
 

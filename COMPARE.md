@@ -19,7 +19,7 @@ read what John shared and holds a reading of it, which moves in here when John s
 | | Derivation (from its public material) | Deliberus |
 |---|---|---|
 | What goes in | premises and conclusions, classified and coded | any text, talk or document; the structure is extracted by AI and checked |
-| What checks an inference | logic and formulas, automatically | small model tasks with measured error rates, code checks around them, and people |
+| What checks an inference | logic and formulas, automatically | narrow model tasks that propose, code that checks the form of what they write, and people; the tasks' error rates are not measured yet |
 | Kind of inference | deductive and computational | mostly defeasible: an inference can be good and still fail in a given case |
 | What a conclusion gets | valid or not (a calculator) | a degree of belief computed from its reasons, each reason's relevance, and a starting estimate from comparable cases |
 | What counts as known | peer-reviewed premises | nothing is fixed: every claim can be attacked, evidence included |
@@ -29,8 +29,9 @@ read what John shared and holds a reading of it, which moves in here when John s
 
 ## Where each could use the other
 
-- **A deductive layer for Deliberus.** Deliberus has decided that a strict inference should be checked by code, not by a
-  model, and has not built that. Derivation's design describes exactly such a checker.
+- **A deductive layer for Deliberus.** Deliberus checks a strict inference (a rule with no exceptions) by code and a
+  logic engine, in one of its tasks so far, and only inside one chain of reasons at a time. Derivation's design lets
+  whole networks of arguments be worked out in logic.
 - **The material Derivation's logic cannot read yet.** Most real arguments rest on generalisations with exceptions and
   on judgements of how much a reason bears. Deliberus's gradual layer exists for those.
 - **Natural input.** Deliberus extracts claims from what people already write and say. A system that needs a formal

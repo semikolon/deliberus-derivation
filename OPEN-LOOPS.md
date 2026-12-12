@@ -8,6 +8,8 @@ leave it in place, so the list reads as a history.*
 - [ ] **A GitHub username for John**, so Fredrik can add him as a collaborator with write access. Reading needs none:
   the repo is public.
 - [ ] **Answer Part 1 and Part 2 of `QUESTIONS.md`**, and write Parts 3 and 4.
+- [ ] **Correct Derivation's circle** in the README's diagram (`assets/two-projects.svg`, plain text inside, and the
+  README's alt text): it is the Deliberus side's reading of the public website and presentation.
 - [ ] **Fill `derivation/`**: the project in your own words, and links to whatever of your material you want here.
 - [ ] **Say whether the Deliberus side's reading of the material John shared privately may go into `COMPARE.md`.**
 
