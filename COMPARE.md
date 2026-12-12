@@ -10,29 +10,35 @@ Most of it, it turns out.
 - Logic at the core and everything built up from premises and conclusions you can look at one by one.
 - When one thing changes, whatever is based on it should update by itself.
 - Wikipedia is the closest thing out there, but it does this for facts and not really for reasoning.
-- There has to be room for very different worldviews, and it's worth finding out where they meet.
-- When people disagree you can get down to the values behind it and talk about those instead.
+- There has to be room for very different worldviews, and it's worth finding out where they meet. You should be able to look at a question from inside each one of them.
+- Words have to be pinned down before an argument can get anywhere. You want to *"operationalize, stipulate and in turn derive the words used in an argument"*. In Deliberus a definition is a claim of its own, and the arguments are supposed to point to the meaning they depend on.
+- When people disagree you can find out where the contradictions are and get down to the values behind them, and talk about those instead.
 - You should be able to point to an argument instead of repeating it. Nobody should have to refute the same thing over and over.
+- It's not only about arguing. You want to calculate things too, from the moon's orbit to what society's resources could do. I want to try out what a set of rules or a policy would lead to, and maybe even let an AI write software from the claims that have held up and build it again when they change. Like a greenhouse that gets watered by the rules people have argued their way to.
 - People choose how deep they want to go, plain language or all the details.
 - In the end it's about making better decisions together.
 - Neither of us thinks we have a monopoly on this.
 
-## What sets us apart, as far as I can tell
+## Where we lean a bit differently, as far as I can tell
 
-Not that much, honestly. I went through your website and presentations again and most of what I first wrote here didn't hold up. These are the ones that are left.
+Not that much. I've gone through your website and presentations a couple of times now and nearly everything I first wrote here turned out to be something we share. What's left is kind of more about where each of us starts than what we want.
 
-**One map or many.** Deliberus wants one shared map where a claim is weighed the same way for everyone. A worldview is then like a pair of glasses you put on to see the map differently. Derivation says there are different types of knowledge so *"we need multiple systems to account for them"*, each one checked by its own standards, with bridges where they overlap. This one goes the deepest, I think. It's an old fork too, people who build knowledge systems have called it [globalize or localize](http://www.cs.toronto.edu/semanticweb/resource/reference/iswc03bestpapers/iswc03-C-OWL.pdf). Cyc started out with everything in one flat world and had to split it into hundreds of contexts in 1989, and after that it was slow and tricky to decide [where each thing belongs](https://courses.csail.mit.edu/6.803/pdf/lenat2.pdf). So there's a price either way.
+**Where we start.** I think both of us want to take every worldview seriously and also learn something from all of them together, we just come at it from opposite ends. Derivation starts from the different ways of knowing. There are different types of knowledge so *"we need multiple systems to account for them"*, each one checked by its own standards, and then you look for common ground that can bridge them. Deliberus starts from one shared map where a claim gets the same best guess for everyone. Then you put on somebody else's glasses, their meaning of a word or what they think matters the most, and see what the map says from there. Two pairs side by side should show the few things you really part ways on. (The glasses aren't built yet by the way.)
 
-**Contradictions.** This is kind of the same choice seen from another angle. With many systems each one can be consistent with itself, and Derivation is open to *"all consistent methods of knowledge - those that don't contradict themselves"*. One shared map has to let the contradictions in, so in Deliberus they're part of it.
+It's an old fork, people who build knowledge systems have called it [globalize or localize](http://www.cs.toronto.edu/semanticweb/resource/reference/iswc03bestpapers/iswc03-C-OWL.pdf) and the people behind that paper wanted both. Cyc started out with everything in one flat world and had to split it into hundreds of contexts in 1989, and after that it was slow and tricky to decide [where each thing belongs](https://courses.csail.mit.edu/6.803/pdf/lenat2.pdf). So there's a price either way I guess.
 
-**Words.** Derivation wants to *"operationalize, stipulate and in turn derive the words used in an argument, as far as possible"*. Deliberus leaves a word the way people use it and keeps track of who means what.
-
-**What else it's for.** You also want to calculate things, from the moon's orbit and how strong a wall has to be to what society's resources could do. I also want Deliberus to help align people and AI.
+**How things get sorted.** You want to organize arguments by field and by epistemology, with something like the Dewey system for inspiration. I'm a bit wary of deciding the categories in advance since they tend to carry a worldview of their own, so in Deliberus they're supposed to grow out of what people say and how they use the words.
 
 **A bet.** My bet is that most disagreement goes away if you dig deep into where it comes from, even when it's about values. Haven't seen you say that, or the opposite. What do you think?
 
+**AI.** I also want Deliberus to help align people and AI. Haven't seen that in your texts, but maybe you've been thinking about it too?
+
 ## What looked like a difference but isn't
 
+- **One map or many.** I think we both need both, see above.
+- **Contradictions.** You say a way of knowing can't contradict itself if Derivation is going to help it. But both of us want to show where different views contradict each other and why.
+- **Words.** I had that as your thing, but I've been sketching on ways to keep track of what people mean by a word since 2013.
+- **Calculating things.** That one too. You have worked examples on your website, on my side it's mostly ideas so far.
 - **Starting from logic.** I was thinking of Deliberus as interconnected syllogisms already in 2011 or so. And your own background page starts with experience, before it gets to deduction.
 - **True or false against best guesses.** You write about margins of error and how the odds shift when theories change. And Deliberus has some steps that are checked strictly with logic.
 - **Peer review against nothing set in stone.** You say sources should *ideally* be peer-reviewed and that old conclusions need updating as the world changes.

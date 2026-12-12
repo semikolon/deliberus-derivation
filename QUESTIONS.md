@@ -35,7 +35,7 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 4. In Deliberus those are two different things. If *birds fly* and this one doesn't, we want to know why. If *a third of red-sky mornings bring rain* and this one didn't, there's nothing to explain. (We call the first kind normic and the second statistical.) Do you have something like that?
 5. Who writes the formal version of a sentence? The person, an organisation, a fixed parser, an AI? And what happens to a sentence nobody can formalise?
 
-**One map or many**
+**Where to start: one map or many**
 6. If two systems of knowledge say opposite things about the same question, what do you see when you look it up in Derivation?
 7. Who decides where one system ends and another begins?
 
@@ -48,6 +48,7 @@ This is where we and our AIs ask each other things. Each of us knows our own pro
 **Working together**
 12. Could another system use your logic engine, as a library or a service? Deliberus only checks a strict step (one whose rule has no exceptions) in one of its tasks so far, so yours would be the first one I'd try.
 13. Would it help to have a shared format for sending arguments back and forth, or is that overkill for now?
+14. When Derivation calculates something, like how fast the moon is moving away, where does that happen? In formulas inside Derivation, or in a program somebody builds from the arguments? One idea I have for Deliberus is to let an AI write the software from the claims that have held up, so it can be built again when they change.
 
 ## Part 3: What you think you know about Deliberus
 

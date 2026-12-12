@@ -35,3 +35,8 @@ many, possibly conflicting, standpoints in one system: Standpoint Logic (Gómez 
 doi.org/10.3233/FAIA210367; Gómez Álvarez, Rudolph and Strass 2022, arxiv.org/abs/2206.06793). *According to X, it is
 so* becomes an operator, standpoints can overlap and be ordered, and ordinary reasoners can run it. It looks close to
 Derivation's multiple epistemologies, and it is a possible middle way between one shared map and many systems.
+
+**2026-12-12 · Deliberus side · second correction the same day, [K] from both projects' own texts.** Three more lines
+in our diagram turned out to be shared: both want to calculate and simulate things, both want to pin down what words
+mean, and both want to look at a question through different worldviews. What is left is mostly where each project starts:
+from the different ways of knowing and then bridges between them, or from one shared map and then different glasses.
