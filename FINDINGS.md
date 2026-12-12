@@ -64,3 +64,10 @@ an objection: *the earthquake may have set it off*, written at the link from the
 the exact answer is 3; without it, 58 %. Fredrik asked whether the example was *"just a failure of imagination"*, and it was. The example of three outlets and one interview
 is of the same kind: draw the interview between the outlets and the conclusion and it counts once. What is left for arithmetic is a premise that two
 different arguments share, each with support of its own. The question about margins of error stands. `deliberus/research/one-derivation-many-readings.md` § 3.
+
+**2026-12-12 · Deliberus side · second correction of the burglar example, [K] from every case worked out by a program.** We said writing the objection was enough. It
+isn't. We let code go through every way three statements can hang together, with every combination of what is known: 13,608 cases. Wherever each thing has one cause,
+our arithmetic is right. It goes wrong exactly where one thing has two causes. For the burglar three things are needed at once: the objection, that an earthquake by
+itself says nothing about burglars, and that the alarm is weighed against how likely it already was. Then it's exact. The program is
+`docs/research/imagining-what-is-not-on-the-map/small_worlds.py` in Deliberus, and it needs no AI.
+**For Derivation:** how do you write that one thing can have two causes, so that learning of one makes the other less likely?

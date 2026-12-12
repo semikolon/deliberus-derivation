@@ -16,8 +16,8 @@ readings.py. The logics that join many frameworks are another session's
    worldviews*.
 2. **It comes with a test for our arithmetic, and half of it passes.** *The weakest premise, the best argument* can be passed from claim to
    claim as a strength alone and is always right. Probability cannot: on 2,000 random maps it went wrong on 1,256, by up to 0.49.
-3. **What looks like a fault in the arithmetic is mostly a claim nobody wrote.** Of three cases, two are put right by writing what is missing, and only
-   the third needs arithmetic (§ 3). His question found this: *"The burglary example, is it just a failure of imagination?"*
+3. **What looks like a fault in the arithmetic is first a claim nobody wrote.** Of three cases, two need something written that is missing (§ 3); ⚠ the burglary then needs arithmetic too
+   ([imagining-what-is-not-on-the-map.md](https://deliberus.com/docs/research/imagining-what-is-not-on-the-map) § 5). His question found this: *"The burglary example, is it just a failure of imagination?"*
 4. **Logic and probability are the two ends of one scale**, with *how much has been shown for it, how much against, and how much nobody has
    shown* in the middle. That middle needs no prior, which is what our map lacks on 1,011 of its 1,014 counted reasons.
 
@@ -104,7 +104,9 @@ imagination"*. Worked out exactly (a burglary 1 night in 100, an earthquake 2 in
 | the alarm | 0.58 | 0.58 | 0.58 | 0.58 |
 | the alarm and an earthquake | **0.03** | 0.58 | **0.58** | 0.04 |
 
-He was right, and the first proposal is withdrawn: it cured the case nobody minds and left the one that matters. What the map lacks is an objection, *the
+He was right: the first proposal cured the case nobody minds and left the one that matters. ⚠ *And withdrawing it whole was the same mistake again. Tried in every state of every small world, the stopped gain, the written
+objection and a third thing, the sign weighed against how likely it already was, are all needed, and together are exact; the objection alone does well here because an alarm is rare
+([imagining-what-is-not-on-the-map.md](https://deliberus.com/docs/research/imagining-what-is-not-on-the-map) § 5).* What the map lacks is an objection, *the
 earthquake may have set it off*, at the link from the alarm to the burglary. Every reading of a sign carries an unsaid *and nothing else caused it*, and that
 is where the objection lands; relevance is already ruled to be argued there (Q33), and Q42 already puts *it was not dew* there for the lawn.
 
@@ -115,7 +117,7 @@ is where the objection lands; relevance is already ruled to be argued there (Q33
 | Case | burglary or earthquake → the alarm | one interview → radio, television, paper | *Swedish authorities already use advanced AI systems* → two separate reasons for an institute |
 | What is missing | an objection at the link | the cause in its place, between the signs and the conclusion | nothing |
 | The question that finds it | *what else could have caused this?* | *where did they all get it from?* | none: the map is complete |
-| What puts it right | writing it (Q33, Q42, BC9: rival explanations share one question) | drawing it so (Q42, AM19) | arithmetic |
+| What puts it right | writing it (Q33, Q42, BC9: rival explanations share one question), and then two repairs to the arithmetic | drawing it so (Q42, AM19) | arithmetic |
 
 What they share: a strength arrives without saying where it came from. The first two are each other's mirror image. The second and the third are the two ends of
 one scale, how much of each reason comes from what they share. With the shared claim at 0.7, adding the two as if they were separate is off by 0.13 when
@@ -125,7 +127,7 @@ all of it does, by 0.05 when most does and by 0.01 when some does.
 material describing consciousness, the evidence that it is conscious *"is much weaker"*. Talk of feelings is the alarm, consciousness the burglary, the training
 text the earthquake. *They would say that anyway* is the same objection about a person with something to gain.
 
-**What is left for code** is to notice. The earthquake was on the map already, under the alarm, and nobody asked what it means one link further up. Once a
+**What is left for code**, besides those two repairs, is to notice. The earthquake was on the map already, under the alarm, and nobody asked what it means one link further up. Once a
 generalization says whether it is causal or evidential (AU15), code can find every sign with another recorded cause and put the question at the link. Where the
 other cause is on no map, somebody has to think of it, and a sign whose rivals nobody has looked for can at least say so (BC9: no rival proposed is a gap in coverage).
 

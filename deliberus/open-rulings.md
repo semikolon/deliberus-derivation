@@ -1,6 +1,6 @@
 # Deliberus: positions waiting for a ruling
 
-Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 449 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
+Generated from the ruling ledger (https://deliberus.com/docs/research/session26-open-rulings) by `scripts/sync_deliberus.py`. 452 rows are open: positions a working session asserted that Fredrik has not yet ruled on. Each line is the row's own plain summary; the full row, its reasons and its evidence are on the site. Read `open-problems.md` first: that is the curated list of what is unsolved.
 
 ## Arc A — Measurement: extraction speed and the live-session budget
 
@@ -619,5 +619,11 @@ Generated from the ruling ledger (https://deliberus.com/docs/research/session26-
 
 - **BP1** What exactly every reader of the graph has in common when their worldviews and standards differ.
 - **BP2** What the strength calculus does when two reasons for or against one claim rest on a claim they have in common.
-- **BP3** What happens at a link that reads a sign when the graph already records something else that causes the sign.
+- **BP3** What happens at a link that reads a sign when the graph also records something else that causes the sign.
 - **BP4** What stands beside a claim's strength to say how much of the question has been shown at all.
+
+## Arc BQ — what somebody might put in: nothing thrown away, some of it to a person first, and no source that is ourselves (2026-12-12)
+
+- **BQ1** What a person gets back when something they said holds nothing the map can store.
+- **BQ2** Which contributions wait for a person before anybody else can read them, and the one exception to nothing being removed.
+- **BQ3** What a text counts for when it got what it says from Deliberus.

@@ -184,6 +184,25 @@ calculation, a prior from its reference class (BC1), a range where dependence is
 slot is itself a model call. So the saving is not fewer calls per claim but calls not repeated: a rule written once,
 checked by code, serves every case it covers.
 
+## 9. Does the filled form say what the claim said? The round trip, and ours
+
+A checked form proves nothing about the claim unless the form says what the claim says. That is the open end of every formal
+check. Two papers of 2026 measure it: on logic puzzles two leading models' proofs passed 87 to 99 % of the time, while one of the
+two mistranslated premises so that nothing in the result showed it (Kim and others, arXiv 2604.19459, opening sections read). And a
+**round trip** (put the sentence into logic, translate back to English, put that into logic again, and let a solver compare the
+two) raised agreement from 45–61 % to 83–85 % on 150 traffic rules, once a failed comparison was used to find which translation had
+gone wrong (Amrollahi, Lopez and Barrett, arXiv 2604.25031, opening sections read).
+
+**What AX5 (a strict inference gets a formal check) already does about it**: no model writes logic. The writer fills slots in its
+own words and code builds the sentences, so one of the two translations is gone. What is left is whether the sentence built
+from the slots still says what the claim on the page says.
+
+**Proposed, a session's, unbuilt**: that comparison is the sameness keeper's question. For each inference under a link, the case and
+the conclusion as built from the slots are put beside the two claims as written, and the keeper reads the pair; any answer but *same*
+sends the inference back to its writer. It needs no new instrument, only a use of one we have. Two cautions. Agreement is evidence and no
+proof, as the paper says of its own. And where the same model wrote the slots and reads the pair, it can make one mistake
+twice ([when-a-second-reader-adds-anything.md](https://deliberus.com/docs/research/when-a-second-reader-adds-anything)).
+
 ## 6. How far to trust this
 
 The engines' behaviour in § 3 was run here. The parser and harness numbers are the helpers', read from the
