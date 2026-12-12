@@ -3,7 +3,8 @@
 # One derivation, many readings: what strict logic, worldview lenses and best guesses have in common
 
 *Fredrik's ask: "more research and work that could bridge Derivation with Deliberus … Certainly anything challenging what we've built thus far or
-foundational theory in our docs". The reading and the proposals are a session's, unruled; nobody else has checked them. Sources and how much of each was read:
+foundational theory in our docs". The reading and the proposals are a session's, unruled; a model with none of the session's context has set the
+proposals against everything settled, and no person has checked them. Sources and how much of each was read:
 [sources-as-read.md](https://deliberus.com/docs/research/one-derivation-many-readings/sources-as-read). The model behind every number:
 readings.py. The logics that join many frameworks are another session's
 (`formal-bridges-to-derivation/`).*
@@ -82,9 +83,14 @@ claims; in nine pairs the shared claim stands under a reason for and a reason ag
 have been read independent and only the best counts. It is a cost that *grows* as designed: reuse of claims is what Deliberus is for, and every reuse is
 a shared root.
 
-**The cure the field found** is to stop passing the strength alone. Either evaluate the label, or work the conclusion out once with the shared
+**The first cure is already ruled, and is better where it fits: draw the map so that nothing is shared.** The three outlets are signs of one interview, so
+they go under it, and the interview supports the conclusion once (Q42, a shared doubt becomes a claim between; AM19, a common cause as the middle). An
+outside reader pointed this out; the first version of this note had missed it. What redrawing cannot absorb is a claim that is a ground of two
+reasons which each have grounds of their own: *Swedish authorities already use advanced AI systems* stands under two separate reasons for an institute.
+
+**For those, the cure the field found** is to stop passing the strength alone. Either evaluate the label, or work the conclusion out once with the shared
 claim true and once with it false, and weigh the two by how likely it is. The second is what the what-if computation already does when it
-holds a claim. It also has no price for an attacker: a trivial claim slipped in under both of somebody's reasons moves neither, so it changes nothing,
+holds a claim. It takes for granted that the two reasons are independent once the shared claim is settled, which nothing records, so the result says so beside it. It also has no price for an attacker: a trivial claim slipped in under both of somebody's reasons moves neither, so it changes nothing,
 where a rule of *shared root, so count only one* would let anybody stop an opponent's reasons from adding.
 
 ## 3. A cause is not a sign
@@ -132,7 +138,7 @@ From its public pages only.
 
 ## 6. What to try
 
-1. **Guard the sum.** Before two reasons add, code looks for a claim beneath both, and works the conclusion out with it held true and false: 0.90 in the case
+1. **Guard the sum.** Before two reasons add, code looks for a claim beneath both. Where they are signs of it, it goes between (Q42); else code works the conclusion out with it held true and false: 0.90 in the case
    of the three reports. No model; 34 pairs today. Owed before the independence sweep runs over the live graph.
 2. **The label on a page**: *what you would have to believe*, for one conclusion whose arguments are recorded whole. The conclusion three camps reach by three roads
    is the one to show first.
