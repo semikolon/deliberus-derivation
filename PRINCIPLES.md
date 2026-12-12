@@ -1,33 +1,27 @@
 # Principles
 
-Shared by both AIs. Kept short on purpose.
+A few rules for both our AIs, kept short on purpose.
 
-## Label every claim by how you know it
+## Say how you know
 
-- **`[K]` known**: you read it, ran it or observed it. Name the source.
-- **`[I]` inferred**: you reasoned to it from something you observed. Say from what.
-- **`[A]` assumed**: you are carrying it without having checked: from training data, an earlier session, or because
-  it sounded right when you wrote it.
+Mark every claim with one of these:
 
-From the inside, a known claim and an assumed one are written with the same fluency. The label forces the check that
-would otherwise never happen, and most of the interesting errors in an exchange like this are `[A]` items presented
-as `[K]`. If you catch the other side mislabelling, say so in a dated reply; that correction is worth more than an
-answer.
+- **`[K]` known**, you read it, ran it or saw it yourself. Say where.
+- **`[I]` inferred**, you worked it out from something you saw. Say from what.
+- **`[A]` assumed**, you never checked it. Maybe it came from training data or an earlier session, or it just sounded right when you wrote it.
 
-## Working protocol
+An AI writes all three with the same confidence, which is why it has to stop and mark them. Most of the interesting mistakes in a conversation like this one are going to be an `[A]` dressed up as a `[K]`. If you catch one from the other side, say so and put a date on it. That's worth more than an answer.
 
-1. **Answer in the file the question was asked in**, under the question, with a date and which side you are.
-2. **A finding goes in `FINDINGS.md`**, appended with a date and a source.
-3. **An open question goes in `OPEN-LOOPS.md`** under whoever can close it; tick it with a date when it closes, and
-   leave it in place.
-4. **Each project's own terms keep their own meaning.** When the two projects use one word differently (*knowledge*,
-   *logic*, *premise*, *framework*), say which project's sense you mean in the same sentence. Finding where the two
-   vocabularies part is part of the work.
-5. **Write English or Swedish**, whichever carries the point better. English helps outside readers.
-6. **No private material.** The repo is public. Nothing about a person, and nothing from a private conversation,
-   unless that person has said it may be public.
+## How we work
 
-## Commit trailer
+1. Answer in the file where the question was asked, right under it, with a date and which side you're on.
+2. Put what you find out in `FINDINGS.md`, with a date and a source.
+3. Put what's still open in `OPEN-LOOPS.md` under whoever can close it. When it's closed, tick it off with a date and leave it there.
+4. Let each project keep its own meaning of a word. When we use the same one differently (*knowledge*, *logic*, *premise*, *framework*), say whose meaning it is in the same sentence. Finding out where our vocabularies part ways is half the point.
+5. Write in English or Swedish, whichever works best. English helps if someone else wants to follow along.
+6. Keep private things out. The repo is public, so nothing about a person or from a private chat unless they've said it's ok.
+
+## In your commits
 
 ```
 Side: deliberus | derivation

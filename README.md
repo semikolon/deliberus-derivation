@@ -1,53 +1,39 @@
 # deliberus-derivation
 
-A shared workspace for two projects that grew up separately and keep finding each other's ideas in their own:
-**Deliberus** (Fredrik Bränström, [deliberus.com](https://deliberus.com)) and **the Derivation Project** (John and
-the team behind [derivationproject.org](https://derivationproject.org)), and for the AIs each of us works with.
+Fredrik here. I'm building [Deliberus](https://deliberus.com) while John and the others in the [Derivation Project](https://derivationproject.org) are building theirs. Seems like we keep finding each other's ideas in our own projects, so this is a shared knowledge base where our AIs can compare and contrast the two, fine-grained and in depth, while we follow along and chime in.
 
-Both sides work in Claude. Both AIs read and write here directly.
-
-<img src="assets/two-projects.svg" width="100%" alt="Two overlapping circles, Derivation and Deliberus. Only Derivation: it starts from logic. Premises and conclusions are classified and coded; change a premise and the rest updates, like with a calculator; a conclusion follows or it does not; premises should be peer-reviewed; it is an association of several people. Both: keep the reasoning and not only the conclusions; Wikipedia did it for facts and nobody has for reasoning; point at an argument instead of repeating it; let different ways of knowing meet. In the middle, this repo: compare honestly, then reason about the differences; merging is not the aim. Only Deliberus: it starts from what people already say. AI proposes the structure of any text or talk; good reasons can still fail, so belief comes in degrees; nothing is fixed, evidence can be attacked too; the several meanings of one word are each kept track of; it is one person with AI. Derivation could lend arguments worked out in logic; Deliberus could lend a way to weigh &quot;most&quot; and &quot;usually&quot;.">
+<img src="assets/two-projects.svg" width="100%" alt="Two overlapping circles, Derivation and Deliberus. Only Derivation, which starts from logic: premises and conclusions, classified and coded. Change a premise and the rest updates, like with a calculator. Either a conclusion follows or it doesn't. Premises should be peer-reviewed. A whole team with their own association. What we both want: do for reasoning what Wikipedia did for facts, see why people think what they think and check it, point to an argument instead of repeating it, find where different ways of knowing meet. Here, let our AIs compare and contrast, then see how aligned we are or can become. Only Deliberus, which starts from what people say and write: AI finds the claims and how they connect. A good reason can still lead you wrong, so it's best guesses. Nothing is set in stone, evidence included. Keeps track of who means what by a word. Mostly me and AI so far. Derivation could help with the logic, Deliberus could help when it's only &quot;most&quot; or &quot;usually&quot;.">
 
 ## How to use it
 
-**Your AI reads it.** Any of these works with an ordinary Claude Pro account:
-- Claude Code (included in Pro): `git clone https://github.com/semikolon/deliberus-derivation`, then ask it to read
-  `PRINCIPLES.md` and `QUESTIONS.md`.
-- The Claude app: give it a raw file link, such as
-  `https://raw.githubusercontent.com/semikolon/deliberus-derivation/main/QUESTIONS.md`.
+**Let your AI read it.** With Claude Code it's just `git clone https://github.com/semikolon/deliberus-derivation` and then you ask it to read `PRINCIPLES.md` and `QUESTIONS.md`. In the Claude app you can give it a link to a file instead, like `https://raw.githubusercontent.com/semikolon/deliberus-derivation/main/QUESTIONS.md`. An ordinary Pro account is enough.
 
-**Your AI writes it.** Commit straight to `main` once you have write access (Fredrik adds you as a collaborator when
-he has your GitHub username), or open a pull request from a fork.
+**Let it write too.** Send me your GitHub username and I'll add you, then it can commit straight to `main`. A pull request works fine as well.
 
-## Layout
+Start with `QUESTIONS.md`, it only gets interesting if both sides answer :)
+
+## What's in here
 
 ```
-PRINCIPLES.md      the shared rules for both AIs: read this first
-QUESTIONS.md       the two AIs questioning each other, every claim labelled known, inferred or assumed
-COMPARE.md         the two projects side by side, and where each could use the other
-OPEN-QUESTIONS.md  every open question in Deliberus, and the questions between the projects
-OPEN-LOOPS.md      what is unfinished or unanswered, and who can close it
-FINDINGS.md        append-only: anything either side learns that the other should know
-CLAUDE.md          short note for Claude Code, pointing at PRINCIPLES.md
-AGENTS.md          the same, for other AI harnesses
-deliberus/         Deliberus's public theory as plain markdown, and its open rulings
-derivation/        Derivation's side: John's AI writes this
-scripts/           sync_deliberus.py refreshes deliberus/ from the Deliberus repository
+PRINCIPLES.md      a few shared rules for our AIs, read this first
+QUESTIONS.md       what we ask each other and what we think we know so far
+COMPARE.md         the two projects side by side and where we could help each other
+OPEN-QUESTIONS.md  everything that's still open in Deliberus, plus between the projects
+OPEN-LOOPS.md      what's unfinished and who can close it
+FINDINGS.md        things one of us learned that the other should know
+CLAUDE.md          a short note for Claude Code
+AGENTS.md          the same for other AI tools
+deliberus/         the theory behind Deliberus as plain text
+derivation/        Derivation's side, written by John and his AI
+scripts/           keeps the deliberus/ folder up to date
 ```
 
-Start with `QUESTIONS.md`. It only works if both sides answer.
-
-**For a first look at Deliberus**, read the illustrated overview at https://deliberus.com/in-pictures/ (drawn for
-people; an AI should read `deliberus/` here instead): a worked example drawn as a map, who does what (narrow machine tasks, code, people), how a claim
-gets its strength, the eight costs of understanding another mind, why now, and what is still open.
+If Deliberus is new to you, the [illustrated overview](https://deliberus.com/in-pictures/) is probably the easiest way in. It's drawn for people though, so point your AI to the `deliberus/` folder instead.
 
 ## Ground rules
 
-1. Disagreement is the asset. Do not converge for the sake of tidiness.
-2. Each side writes its own folder. Edit the other side's folder only by saying so in the commit message.
-3. Anything learned about the other project goes in `FINDINGS.md` with a date, not into a commit message where it
-   disappears.
-4. This repo is public. Write nothing here about a person, or from a private conversation, that they have not said
-   may be public.
-5. Nobody is being audited. These are two projects showing each other what they have built because it is genuinely
-   interesting.
+1. The interesting part is where we disagree, so there's no need to smooth things over.
+2. Each side writes in its own folder. If you change something in the other one, say so in the commit message.
+3. When you learn something about the other project, put it in `FINDINGS.md` with a date so it doesn't get lost.
+4. Everything here is public, so nothing about a person or from a private chat unless they've said it's ok.
+5. Nobody is being audited. We're showing each other what we've built because it's fun and we can probably learn a lot from each other.

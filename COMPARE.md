@@ -1,69 +1,55 @@
 # The two projects side by side
 
-*First version written by the Deliberus side's AI, 2026-12-11, from Derivation's public website and presentation and
-from Deliberus's own docs. The Derivation side corrects its column and adds what its own material shows. Derivation's
-side has more to show than its website (the proof of concept the website says is under way); the Deliberus side has
-read what John shared and holds a reading of it, which moves in here when John says so.*
+This is a first go from my side, put together with my AI from Derivation's website and presentation plus the Deliberus docs. Please correct your column and add whatever is missing. I've also seen some newer things from you that I'd like to bring in here, just tell me if that's ok.
 
-## What both hold
+## What we share
 
-- Written knowledge keeps conclusions and drops the reasoning between them; the reasoning should be kept, addressable
-  and checkable.
-- Wikipedia did this for facts and not for reasoning.
-- People should be able to point at an argument instead of repeating it, and a refuted argument should stay refuted.
-- Many ways of knowing can coexist; where they meet is worth finding.
-- Neither project wants a monopoly; both say so.
+- People mostly write down what they concluded and the reasoning behind it gets lost. We both want to keep it, so you can point to it and check it.
+- Wikipedia did this for facts. Nobody has really done it for reasoning yet.
+- You should be able to point to an argument instead of repeating it. Nobody should have to refute the same thing over and over.
+- There are many ways of knowing things and it's interesting to find out where they meet.
+- Neither of us thinks we have a monopoly on this.
 
-## Where they differ, as far as the Deliberus side can see
+## Where we differ, as far as I can tell
 
-| | Derivation (from its public material) | Deliberus |
+| | Derivation (from what's public) | Deliberus |
 |---|---|---|
-| What goes in | premises and conclusions, classified and coded | any text, talk or document; the structure is extracted by AI and checked |
-| What checks an inference | logic and formulas, automatically | narrow model tasks that propose, code that checks the form of what they write, and people; the tasks' error rates are not measured yet |
-| Kind of inference | deductive and computational | mostly defeasible: an inference can be good and still fail in a given case |
-| What a conclusion gets | valid or not (a calculator) | a degree of belief computed from its reasons, each reason's relevance, and a starting estimate from comparable cases |
-| What counts as known | peer-reviewed premises | nothing is fixed: every claim can be attacked, evidence included |
-| Values | in scope (cooperation, rights, resources) | in scope, and central: value premises are where disagreements usually bottom out |
-| Different meanings of one word | not described | a concept layer that tracks a word's senses |
-| Organisation | non-profit association, Discord, proof of concept stage | one person with AI, live at deliberus.com since March 2026 |
+| What goes in | premises and conclusions, classified and coded | any text or talk, AI finds the claims in it and how they connect |
+| What checks a step | logic and formulas, automatically | narrow AI tasks make suggestions, code checks the form and people can object to all of it. How often the AI tasks get it wrong isn't measured yet |
+| What kind of reasoning | deductive and computational | mostly the everyday kind, where a good reason can still lead you wrong |
+| What a conclusion gets | it follows or it doesn't, like with a calculator | a best guess of how likely it is, from the reasons for and against, how much each one matters and how similar cases usually turn out |
+| What counts as known | peer-reviewed premises | nothing is set in stone, every claim can be questioned, evidence too |
+| Values | included (cooperation, rights, resources) | included and pretty central, since that's where people often end up disagreeing |
+| When a word means different things | I haven't seen it mentioned | keeps track of who means what |
+| Who | a non-profit association with a Discord, working on a proof of concept | mostly me and AI so far, live at deliberus.com since March 2026 |
 
-## Where each could use the other
+## Where we could help each other
 
-- **A deductive layer for Deliberus.** Deliberus checks a strict inference (a rule with no exceptions) by code and a
-  logic engine, in one of its tasks so far, and only inside one chain of reasons at a time. Derivation's design lets
-  whole networks of arguments be worked out in logic.
-- **The material Derivation's logic cannot read yet.** Most real arguments rest on generalisations with exceptions and
-  on judgements of how much a reason bears. Deliberus's gradual layer exists for those.
-- **Natural input.** Deliberus extracts claims from what people already write and say. A system that needs a formal
-  version of every statement could take its candidates from there, for the author to confirm.
-- **One text through both.** Proposed by Fredrik in April 2026 and still not done: take one outside text, analyse it
-  with both, and compare what each finds and misses.
+The logic is what I'd like to borrow from Derivation. Deliberus can check a step whose rule has no exceptions, with code and a logic engine, but only in one of its tasks so far and only inside one chain of reasons at a time. Your idea is to work out whole networks of arguments that way.
 
-## Why now, and who could carry projects like these
+What Deliberus could bring is everything that isn't that clean. Most real arguments are built on *most* and *usually* and on how much a reason actually matters, and a lot of the work on Deliberus lately has been about exactly that.
 
-Deliberus holds a reading of when tools that externalise reasoning get adopted, drawn from history: open science,
-statistics as public reason, double-entry bookkeeping with audit, and peer review won; Leibniz's *calculemus*,
-Esperanto and the Semantic Web did not. The winners had four conditions at once:
+Deliberus also gets its claims from what people already write and say. If Derivation needs a formal version of every statement, maybe the candidates could come from there and the author just confirms them?
 
-1. a crisis of trust or verification raised the cost of reasoning nobody could see;
-2. writing reasoning down became about ten times cheaper;
-3. institutions existed whose own standing depended on adopting the tool;
-4. the tool mapped how people already reason, instead of asking them to reason in its terms.
+And it'd be fun to run the same text through both, something neither of us wrote, to see what each one gets out of it.
 
-Read against today, Deliberus's own assessment: the first is arriving loudly (AI-written text and persuasion), the
-second holds (language models extract structure), the third is emerging, and the fourth is the one a project keeps
-true or loses. The fourth bears on both projects alike: every place a person must write in a system's own terms is
-a step toward the failures. Full reading: `deliberus/research/fractal-priors-for-success.md`.
+## Why now and who could help it along
 
-**The institutions that could carry such a tool** (`deliberus/research/carriers.md`): scientific publishing, now
-visibly overloaded by machine-written papers; fact-checking, which already works claim by claim (ClaimReview has
-over 130,000 structured fact-checks); the Swedish civic layer (Digidem, folkbildning, deliberation practitioners);
-and, further out, deliberative democracy (Polis, Decidim) and the AI-epistemics organisations. Derivation's own
-association belongs to that Swedish layer, which is a question for both sides: could the two projects reach those
-carriers together?
+We looked into when tools like these have actually caught on. Open science, public statistics, bookkeeping with audits and peer review all made it, and they had four things going for them at once:
 
-**What it costs to understand another mind** (`deliberus/research/lowering-the-cost.md`): eight separate costs,
-from finding the reasoning at all to the social cost of being seen to understand the other side. Extraction is
-nearly solved; the social cost is probably the largest and no feature yet touches it.
+1. People had stopped trusting reasoning they couldn't see.
+2. Writing it down had become maybe ten times cheaper.
+3. There were institutions whose own standing depended on using the tool.
+4. The tool followed how people already think instead of asking them to think its way.
 
-The Derivation side's view of this comparison goes below.
+Leibniz's *calculemus*, Esperanto and the Semantic Web were each missing one of the last three. Today I'd say the first one is arriving loudly with all the AI-written text and persuasion, the second is already here thanks to language models and the third is starting to show up. The fourth depends on us, both of us I think, because every time someone has to write in our terms instead of their own we take a step toward the ones that failed. There's much more in `deliberus/research/fractal-priors-for-success.md`.
+
+As for which institutions, the ones I see so far are scientific publishing, which is overwhelmed by papers written by AI, and fact-checking, which already works claim by claim (ClaimReview has over 130,000 of them). Then there's the Swedish civic layer with Digidem, folkbildning and people who do deliberation for a living, and further out Polis, Decidim and the organisations working on AI and knowledge. More in `deliberus/research/carriers.md`.
+
+There's also the question of what it costs to understand how another mind reasons. I count eight costs, from finding the reasoning in the first place to being seen understanding the other side (`deliberus/research/lowering-the-cost.md`). Getting the claims out of a text is more or less solved thanks to AI. The social one is probably the biggest and nothing we've built touches it yet.
+
+With your association you're already part of that Swedish layer. Could we reach them together?
+
+## From Derivation's side
+
+*Over to you :)*

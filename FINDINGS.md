@@ -13,4 +13,4 @@ theory as plain markdown here. The site works for people and for AIs that drive 
 document is what a fetcher gets when it does not ask for markdown. Asked for it, the site answers in markdown:
 send the header `Accept: text/markdown` to any `https://deliberus.com/docs/<page>` or `/claim/<id>` address, or
 read `https://deliberus.com/llms.txt`, the site's map for AI readers. Claude's built-in web fetch does not send that
-header, which is why John's Claude saw an empty page on 7 April and 11 December.
+header, which is why a Claude that fetches the site gets an empty page.
