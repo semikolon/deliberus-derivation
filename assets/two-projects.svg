@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1190" role="img" aria-labelledby="t d">
 <title id="t">Derivation and Deliberus as two circles that mostly overlap</title>
-<desc id="d">What we both want, by far the biggest part: Map what humanity knows and how we know it. Logic at the core. Change one thing and what's based on it updates. Let one shared map and many worldviews keep shaping each other. Pin down what the words actually mean. Find out where we really disagree, down to the values. Point to an argument instead of repeating it. Calculate and simulate things, not only argue. Browse it by field or by question. Help people decide things together. Here: let our AIs compare and contrast, then see how aligned we are or can become. Where I think Derivation leans a bit more: Let each worldview be there on its own terms. John, what am I missing here? Where Deliberus leans a bit more: Weave together what we can learn from all of them. Bet that most disagreement goes away when you dig deep. Help align people and AI too.</desc>
+<desc id="d">What we both want, by far the biggest part: Map what humanity knows and how we know it. Logic at the core. Change one thing and what's based on it updates. Let one shared map and many worldviews keep shaping each other. Pin down what the words actually mean. Find out where we really disagree, down to the values. Point to an argument instead of repeating it. Calculate and simulate things, not only argue. Browse it by field or by question. Help people decide things together. Here: let our AIs compare and contrast, then see how aligned we are or can become. Where Derivation leans a bit more: Let each way of knowing keep its own standards, and let none of them decide for the others. Shared ground counts when its holders agree to it. A foundation is where a framework begins. Where Deliberus leans a bit more: Weave together what we can learn from all of them. Bet that most disagreement goes away when you dig deep. Help align people and AI too.</desc>
 <style>
   svg { --bg:#f7f8fc; --ink:#1e2433; --dim:#566076; --a:#0f8f8a; --b:#7a45d6; --mid:#ffffff; --fa:.17; --fb:.15 }
   @media (prefers-color-scheme: dark) { svg { --bg:#10141d; --ink:#e8ebf3; --dim:#a3adc2; --a:#3fd0c6; --b:#b18bff; --mid:#1c2231; --fa:.17; --fb:.18 } }
@@ -22,10 +22,12 @@
 <use href="#A" fill="none" stroke="var(--a)" stroke-width="4"/>
 <use href="#B" fill="none" stroke="var(--b)" stroke-width="4"/>
 
-<text class="name" x="500" y="108" style="fill:var(--a)">Derivation</text>
-<text class="only" x="500" y="145">where I think they lean a bit more</text>
-<text x="500" y="196">Let each worldview be there on its own terms</text>
-<text class="only" x="500" y="238">John, what am I missing here?</text>
+<text class="name" x="500" y="100" style="fill:var(--a)">Derivation</text>
+<text class="only" x="500" y="134">where we lean a bit more</text>
+<text x="500" y="176">Let each way of knowing keep its own standards</text>
+<text x="500" y="208">and let none of them decide for the others</text>
+<text x="500" y="240">Shared ground counts when its holders agree to it</text>
+<text x="500" y="272">A foundation is where a framework begins</text>
 <text class="both" x="500" y="384">What we both want</text>
 <text x="500" y="430">Map what humanity knows and how we know it</text>
 <text x="500" y="464">Logic at the core</text>

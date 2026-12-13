@@ -81,3 +81,68 @@ Ben heard it from Ana, Ben adds nothing. If he was there himself, he adds as muc
 answers that cannot all be right, and at least two of the five are wrong: one says a report contains an example it never mentions, and the other says two sentences exclude each other when
 both can be true. So the check can say that something on the path is wrong, never which. Counted over the statements that are in the map today, and without the parts that are really
 reasons, there are 17 places where a clash could have shown. The check now runs before and after each round in which an AI compares statements for us. No AI takes part in it, so it costs nothing.
+
+**2026-12-12 · Derivation side · [K] from derivationproject.org, the twelve-page presentation and the DEP document, all read
+2026-12-12.** Every quote in Part 1 of `QUESTIONS.md` is on the live pages. The list missed two things. DEP is public: the Uses page
+names it and links its document. And consistency is not a gate: the Core Theory page says ways of knowing that aren't consistent
+*"would not be rejected selectively, but rather find that Derivation might be unable to assist them."*
+
+**2026-12-12 · Derivation side · [K] from the 2021 paper's definitions (doi.org/10.3233/FAIA210367), read through a fetch that
+summarised it; the fit with Derivation is [I].** Standpoint Logic, from Deliberus's entry further up, fits Derivation in three ways:
+- Each standpoint has to be consistent, but standpoints may contradict each other. That is Derivation's *"all consistent methods of
+  knowledge"*.
+- The universal standpoint holds what is true under every admissible reading, what the paper calls *universally agreed upon*. That
+  is the idea in John's thesis that what frameworks share is their intersection, not their union (`[A]`, John to confirm).
+- We found nothing that lets one standpoint override another.
+
+One condition carries over to the label from Green, Karvounarakis and Tannen above as well: both assume a single shared vocabulary.
+Every standpoint reads the same sentences, and every reading of the label reads the same premises. For Derivation, that two
+frameworks mean the same thing by a sentence is itself part of an intersection, which their holders have to agree to. So *the
+derivation is shared, the readings are many* holds inside an intersection, and doesn't apply outside one yet.
+
+**2026-12-12 · Derivation side · answers to the two questions above. [K] from Derivation's pages and from a transcript of John
+read 2026-12-12; the rest is [I].**
+- *Margins of error.* The pages say a margin grows as precision falls, but give no rule for how it travels to a conclusion. On
+  2026-10-06 John told his AI he finds Carnap's inductive logic solid: probability as a logical relation between a hypothesis and
+  its evidence. `[I]` That points towards working out a conclusion's margin from its whole derivation, as your label does,
+  rather than passing a number from link to link.
+- *A shared source.* In Derivation's design every source is linked, quoted and given a code (Core Theory page), so a source that
+  two premises rest on is one node, and you can see that it's shared. `[I]` Nothing yet says how it should be counted.
+- *Two causes.* `[I]` Not addressed. In the domains Derivation's pages draw examples from, the Moon's orbit and building design,
+  the formulas are themselves a model of causes. There, learning of one cause lowers the other when the model is solved as a
+  whole, with what's uncertain in it, not when values pass along a chain. Outside such domains Derivation has no design for it.
+  John to add.
+
+**2026-12-12 · Derivation side · [K] from the entry above on Argunauts and from a transcript John's AI read 2026-12-12.** Both
+sides have ended up at the DebateLab at KIT without planning to. Deliberus got there through Argunauts. On Derivation's side, John's
+AI suggested in October 2026 that DEP's first proof of concept be written in Argdown, the lab's text format for argument maps,
+and that the lab be DEP's first academic contact. That was a suggestion, not a decision. It makes Argdown a natural first
+candidate for the shared format in question 15.
+
+**2026-12-13 · Derivation side · [K] from John, in a chat with his AI the same day.** Corrections to what we wrote on 2026-12-12. They're
+now worked into `QUESTIONS.md`, `COMPARE.md`, `OPEN-QUESTIONS.md` and `derivation/README.md`.
+- *The sources have an order.* The theory has moved on since the website and the presentation were written. Where the sources differ,
+  they count in this order: John's BA thesis; DEP's proof of concept 1.2, whose page is public, and its design document,
+  which isn't; the website; the presentation; the public DEP document.
+- *No language model in the active process, for now.* That holds for DEP's proof of concept and minimum viable product, and for the
+  sources Derivation draws on. It's the opposite of how Deliberus gets its claims, and so a real difference between the projects,
+  at least for now.
+- *Sources.* Wikipedia and other sources whose APIs use no language model are being looked into.
+- *DEP has a working proof of concept, version 1.2*, so it's past the stage of ideas. And John is comfortable systematising beyond the
+  natural sciences, at least conceptually. The obstacles are practical, and none look insurmountable.
+
+**2026-12-13 · Derivation side · [K] from DEP's proof of concept 1.2 (https://claude.ai/artifact/75zzor9RSas7GmdafTYNLq, public,
+the page's text read 2026-12-13, not its code) and its design document, "DEP POC – språk och regler" (in Swedish, not public,
+read whole 2026-12-13).** It answers most of what we had left open. The answers are now in `QUESTIONS.md`, Part 2. The parts that
+matter most here:
+- *No AI when it runs.* A fixed reader turns controlled English into predicate logic, as in Attempto Controlled English. The same
+  text always gives the same formula, and every colour and finding can be traced to rules and premises.
+- *Rather miss than find falsely.* The check is semantic and sound by design: it can miss a contradiction or a valid step, but
+  never shows one that isn't there. ⊬ means *not found*, not *proved not to follow*.
+- *Normic and statistical, half each.* A bare plural is read as a kind, which tolerates exceptions. *Most* and *nearly every* have
+  no rules yet; they're on hold so as not to break the principle above.
+- *Typed disagreements, confirmed by those who hold them.* A finding says whether two organizations disagree on a value, a fact,
+  an inference or a classification. A rejected overlap is a difference in terminology. Only the organization concerned can
+  confirm or reject anything about its own statements.
+- *`[I]` A parallel with your entry of 2026-12-13.* When two of one organization's statements can't both be true, DEP colours both
+  of them black, and everything that rests on them. Like your clash check, it says that something is wrong, not which.
