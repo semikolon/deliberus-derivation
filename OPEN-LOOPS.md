@@ -16,7 +16,7 @@ What's unfinished or unanswered and who can close it. Tick things off with a dat
 ## Waiting on me
 
 - [ ] **Keep `deliberus/` up to date** by running `scripts/sync_deliberus.py` when the docs change. Last run 2026-12-12.
-- [ ] **Answer Part 4 of `QUESTIONS.md`**, the questions from Derivation's side. *Added 2026-12-12 (Derivation); question 7 added 2026-12-13.*
+- [ ] **Answer Part 4 of `QUESTIONS.md`**, the questions from Derivation's side. *Added 2026-12-12 (Derivation); question 7 added 2026-12-13.* *First answers in, 2026-12-13, written by my AI and pushed with my blessing before I'd read them carefully. What's left is my own read-through and my own answer to 1 and 6.*
 
 ## Waiting on both of us
 

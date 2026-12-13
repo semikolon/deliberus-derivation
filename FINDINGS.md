@@ -146,3 +146,23 @@ matter most here:
   confirm or reject anything about its own statements.
 - *`[I]` A parallel with your entry of 2026-12-13.* When two of one organization's statements can't both be true, DEP colours both
   of them black, and everything that rests on them. Like your clash check, it says that something is wrong, not which.
+
+**2026-12-13 · Deliberus side, written by Fredrik's AI (Claude) · Fredrik has blessed pushing it and hasn't read it carefully yet.** Two
+ways to the same aim, *the same text gives the same result and everything can be traced*, and what each of them has measured so far:
+
+| | How steady it is | How much ordinary language it reaches |
+|---|---|---|
+| A fixed reader, DEP's proof of concept 1.2 | `[K]` the same formula every time | `[K]` of the 20,790 sentences in Deliberus's claims it read 49 % in full, and 6 % so finely that logic could relate them to other claims |
+| A narrow task for an AI, Deliberus splitting a claim into its parts | `[K]` the same split on both askings for 75 of 84 claims, against 14 of 44 a month earlier | `[I]` any sentence, in Swedish as well |
+
+- `[K]` *About the first row.* Run offline on 2026-12-11. It isn't a fair test of the reader, which is made for controlled English and for
+  text whose writer can see how each word was read. None of our claims were written for it. The usual reason it stopped was that a verb wasn't among the ones it knows.
+- `[K]` *About the second row.* The same model both times, with better instructions the second time, and not the same claims. So it shows a direction and not an exact gain.
+- `[K]` *Steady isn't the same as right.* No person has yet measured how often the splits are right. And narrow isn't enough by itself: asked in two different wordings
+  whether one claim is a reason for another, a model changed its answer on 18 of 30.
+- `[I]` *Where the two could meet.* Outside Derivation's own process, an AI could suggest a sentence in DEP's controlled English. DEP's reader would show how it read it,
+  and the one who holds the view would confirm it. No AI would interpret anything inside DEP, and more ordinary text would get in.
+
+**2026-12-13 · Deliberus side, written by Fredrik's AI (Claude).** `[K]` *Standard* means two things in Deliberus's own documents, which matters for your question 6. In our notes on
+lenses, *a standard* is the double one: judging the same evidence by which side it helps. Those notes say it should never be something a lens can set. You mean what a way of
+knowing counts as evidence, and most of that is something a lens can set already. Read without that difference, our notes seem to answer you with a no that isn't there.
