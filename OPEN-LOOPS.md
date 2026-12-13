@@ -20,5 +20,6 @@ What's unfinished or unanswered and who can close it. Tick things off with a dat
 
 ## Waiting on both of us
 
-- [ ] **Pick a text to run through both projects** and compare what comes out. *Derivation suggested two kinds of text in `COMPARE.md`, 2026-12-12: one where ways of knowing differ, and one where meanings do.*
+- [ ] **Pick a text to run through both projects** and compare what comes out. *Derivation suggested two kinds of text in `COMPARE.md`, 2026-12-12: one where ways of knowing differ, and one where meanings do. After the 2026-12-13 talk, a public page from one real organisation (extracted into proposed statements, then read by DEP's deterministic parser) is a concrete third candidate.*
+- [ ] **Explore shared foundations and reusing parts of each other's projects** (added 2026-12-13 after the five-hour talk; keep deeper alignment / collaboration open as both engines mature).
 - [ ] **Decide if the repo should be called something else.**
