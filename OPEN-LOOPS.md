@@ -4,7 +4,7 @@ What's unfinished or unanswered and who can close it. Tick things off with a dat
 
 ## Waiting on Derivation
 
-- [ ] **Send me your GitHub username** if you want to write here. Reading works without it.
+- [x] **Send me your GitHub username** if you want to write here. Reading works without it. (2026-12-13)
 - [ ] **Answer parts 1 and 2 of `QUESTIONS.md`** and write parts 3 and 4.
 - [ ] **Correct your circle** in the diagram (`assets/two-projects.svg`, it's plain text inside, plus the alt text in the README). It's only my reading of your website and presentation.
 - [ ] **Fill `derivation/`** with the project in your own words and links to whatever you want to have here.
