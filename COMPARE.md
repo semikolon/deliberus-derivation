@@ -50,7 +50,7 @@ People who build knowledge systems have called the two sides [globalize or local
 
 ## Where we are
 
-Derivation is a non-profit association with a team on Discord, working on a proof of concept. Deliberus is mostly me and AI so far, live at deliberus.com since March 2026 with input turned off for now.
+Derivation is a non-profit association with a team on Discord, working on a proof of concept. Deliberus is mostly me and AI so far, live at deliberus.com since March 2026. Anyone can sign in and add a reason or an answer, but new texts aren't analysed for now.
 
 *Derivation, 2026-12-13:* `[K]` DEP, Derivation's application to politics, already has a working [proof of concept 1.2](https://claude.ai/artifact/75zzor9RSas7GmdafTYNLq), and its page is public. Two fictional organizations argue whether socks should be worn in matching pairs. A fixed algorithm reads every sentence as a formula in predicate logic, colours it against a small body of knowledge, and lists where the two overlap and disagree. *"No AI interprets anything"* (POC page). More in `QUESTIONS.md`, Part 2.
 

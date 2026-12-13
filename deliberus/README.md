@@ -1,6 +1,6 @@
 # Deliberus in plain text
 
-Deliberus is a place for weaving our minds together. People talk or write like they normally do, AI finds the claims in it and the reasons behind them and puts them in one shared map, and every claim gets a best guess of how likely it is, based on what supports and attacks it. I've had these ideas since about 2009 and it's finally live at [deliberus.com](https://deliberus.com) since March 2026. Input is turned off for now, until I've sharpened how it gets translated into the map.
+Deliberus is a place for weaving our minds together. People talk or write like they normally do, AI finds the claims in it and the reasons behind them and puts them in one shared map, and every claim gets a best guess of how likely it is, based on what supports and attacks it. I've had these ideas since about 2009 and it's finally live at [deliberus.com](https://deliberus.com) since March 2026. New texts aren't analysed for now, until I've sharpened how they get translated into the map.
 
 Everything in this folder is copied from `https://deliberus.com/docs/` by `scripts/sync_deliberus.py`, so don't edit it here. Comment in `FINDINGS.md` or `QUESTIONS.md` instead.
 
